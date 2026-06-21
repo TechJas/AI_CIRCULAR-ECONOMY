@@ -1,0 +1,253 @@
+/* ══════════════════════════════════════════════════════════════
+   AI Circular Economy Platform — Dark Glassmorphism Theme
+   ══════════════════════════════════════════════════════════════ */
+
+/* ─── Google Font Import ───────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ─── Global Styles ────────────────────────────────────────── */
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.stApp {
+    background: #0F1117;
+}
+
+/* ─── Sidebar Styling ──────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: rgba(18, 20, 30, 0.95) !important;
+    backdrop-filter: blur(20px);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+section[data-testid="stSidebar"] .stRadio > label {
+    color: #B0BEC5 !important;
+}
+
+section[data-testid="stSidebar"] .stRadio > div > label {
+    background: rgba(30, 33, 48, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    padding: 10px 16px !important;
+    margin-bottom: 4px;
+    transition: all 0.2s ease;
+    color: #B0BEC5 !important;
+}
+
+section[data-testid="stSidebar"] .stRadio > div > label:hover {
+    background: rgba(46, 125, 50, 0.2);
+    border-color: rgba(46, 125, 50, 0.3);
+    transform: translateX(4px);
+}
+
+section[data-testid="stSidebar"] .stRadio > div > label[data-checked="true"] {
+    background: linear-gradient(135deg, rgba(46, 125, 50, 0.3), rgba(249, 168, 37, 0.15));
+    border-color: #2E7D32;
+}
+
+/* ─── Headers ──────────────────────────────────────────────── */
+h1, h2, h3 {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    font-size: 2rem !important;
+}
+
+/* ─── Form Elements ────────────────────────────────────────── */
+.stSelectbox > div > div,
+.stNumberInput > div > div > input,
+.stTextInput > div > div > input {
+    background: rgba(30, 33, 48, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 10px !important;
+    color: #FFFFFF !important;
+}
+
+.stSelectbox > div > div:focus-within,
+.stNumberInput > div > div > input:focus,
+.stTextInput > div > div > input:focus {
+    border-color: #2E7D32 !important;
+    box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.2) !important;
+}
+
+/* ─── Sliders ──────────────────────────────────────────────── */
+.stSlider > div > div > div > div {
+    background: linear-gradient(90deg, #2E7D32, #F9A825) !important;
+}
+
+/* ─── Buttons ──────────────────────────────────────────────── */
+.stButton > button {
+    background: linear-gradient(135deg, #2E7D32, #1B5E20) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 12px 32px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3) !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.4) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0) !important;
+}
+
+/* ─── Form Submit Button ───────────────────────────────────── */
+.stFormSubmitButton > button {
+    background: linear-gradient(135deg, #2E7D32, #F9A825) !important;
+    color: #0F1117 !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 14px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 20px rgba(249, 168, 37, 0.3) !important;
+}
+
+.stFormSubmitButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 30px rgba(249, 168, 37, 0.4) !important;
+}
+
+/* ─── Tabs ─────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: rgba(30, 33, 48, 0.5);
+    border-radius: 12px;
+    padding: 4px;
+    gap: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: transparent;
+    border-radius: 10px;
+    color: #B0BEC5 !important;
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background: rgba(46, 125, 50, 0.15);
+    color: #FFFFFF !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: rgba(46, 125, 50, 0.25) !important;
+    color: #4CAF50 !important;
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background: #2E7D32 !important;
+}
+
+/* ─── DataFrames ───────────────────────────────────────────── */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ─── Metrics ──────────────────────────────────────────────── */
+[data-testid="stMetric"] {
+    background: rgba(30, 33, 48, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 20px !important;
+}
+
+/* ─── Plotly Charts ────────────────────────────────────────── */
+.stPlotlyChart {
+    background: rgba(30, 33, 48, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 12px;
+}
+
+/* ─── Info / Warning / Error Boxes ─────────────────────────── */
+.stAlert {
+    border-radius: 12px !important;
+    border: none !important;
+}
+
+div[data-testid="stInfo"] {
+    background: rgba(33, 150, 243, 0.1) !important;
+    border-left: 4px solid #2196F3 !important;
+}
+
+div[data-testid="stWarning"] {
+    background: rgba(255, 152, 0, 0.1) !important;
+    border-left: 4px solid #FF9800 !important;
+}
+
+div[data-testid="stError"] {
+    background: rgba(244, 67, 54, 0.1) !important;
+    border-left: 4px solid #F44336 !important;
+}
+
+div[data-testid="stSuccess"] {
+    background: rgba(76, 175, 80, 0.1) !important;
+    border-left: 4px solid #4CAF50 !important;
+}
+
+/* ─── Spinner ──────────────────────────────────────────────── */
+.stSpinner > div {
+    border-color: #2E7D32 !important;
+}
+
+/* ─── Divider ──────────────────────────────────────────────── */
+hr {
+    border-color: rgba(255, 255, 255, 0.06) !important;
+    margin: 24px 0 !important;
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0F1117;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2A2D3E;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3A3D4E;
+}
+
+/* ─── Label Styling ────────────────────────────────────────── */
+.stSelectbox label,
+.stNumberInput label,
+.stTextInput label,
+.stSlider label {
+    color: #B0BEC5 !important;
+    font-weight: 500 !important;
+    font-size: 0.85rem !important;
+}
+
+/* ─── Expander ─────────────────────────────────────────────── */
+details {
+    background: rgba(30, 33, 48, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 12px !important;
+}
+
+/* ─── Form Container ───────────────────────────────────────── */
+[data-testid="stForm"] {
+    background: rgba(30, 33, 48, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 24px;
+}

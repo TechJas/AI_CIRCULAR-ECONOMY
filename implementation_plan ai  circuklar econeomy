@@ -1,0 +1,52 @@
+# Scaffold Banana Agricultural Intelligence Platform Architecture
+
+Based on your system analysis and the PRD, the next step is to upgrade the architecture from a simple notebook-based layout to a mature AI System Design. I will scaffold the exact directory structure and boilerplate files you outlined.
+
+## Proposed Changes
+
+We will create the following folder structure and placeholder files to establish the operational clarity and service flow you requested.
+
+### Data Layer
+- **`data/raw/`**: For immutable original datasets.
+- **`data/cleaned/`**: For datasets where nulls/duplicates are fixed.
+- **`data/processed/`**: For encoded/scaled, ML-ready datasets.
+
+### Model Registry Layer
+- **`models/`**: To store standardized `.pkl` model files. (Empty placeholders or READMEs can be placed here to mark the directory, or empty files if preferred).
+
+### Experimentation Layer
+- **`notebooks/`**: A professional ML lifecycle sequence.
+  - `01_data_cleaning.ipynb`
+  - `02_feature_engineering.ipynb`
+  - `03_farmer_income_modeling.ipynb`
+  - `04_market_price_modeling.ipynb`
+  - `05_logistics_spoilage_modeling.ipynb`
+  - `06_waste_profit_modeling.ipynb`
+  - `07_model_evaluation.ipynb`
+
+### Application Layer
+- **`app/app.py`**: The main Streamlit dashboard entry point.
+- **`app/modules/`**: The separated business logic for each product feature.
+  - `farmer_module.py`
+  - `market_module.py`
+  - `logistics_module.py`
+  - `waste_module.py`
+- **`app/services/`**: The service layer for centralized orchestration.
+  - `model_loader.py`
+  - `predictor.py`
+  - `preprocessing_service.py`
+- **`app/utils/`**: Utilities and constants.
+  - `helpers.py`
+  - `constants.py`
+- **`app/assets/`**: Images, CSS, or other static assets.
+
+## Open Questions
+
+> [!IMPORTANT]
+> Since the current folder is entirely empty, I will be creating empty boilerplate files and directories.
+> 
+> **Question:** Do you want me to add basic starter code (like Streamlit scaffolding in `app.py`, basic class structures in the `services/` and `modules/` files, or an initial `README.md`), or just empty files to establish the structure?
+
+## Verification Plan
+1. Ensure all directories and placeholder files are created in the correct hierarchy.
+2. Verify that the application structure supports the orchestrational service flow required by the PRD.
