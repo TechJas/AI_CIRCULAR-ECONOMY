@@ -1,0 +1,791 @@
+farmer_id,district,age,gender,farming_experience_years,farm_size_hectare,irrigation_type,annual_income,fertilizer_usage,smartphone_access,marketplace_usage_frequency,preferred_banana_variety,education_level,organic_farming,loan_status,income_missing_flag,farm_size_missing_flag
+5001,Erode,26,Male,5,0.4,Rain-fed,161525.16,unknown,Yes,Monthly,Robusta,Higher Secondary,No,Active Loan,0,0
+5002,Namakkal,51,Female,7,2.12,Drip Irrigation,390962.59,moderate,Yes,Daily,Monthan,Unknown,No,Active Loan,0,0
+5003,Erode,64,Male,33,2.13,Canal Irrigation,712306.66,moderate,Yes,Monthly,Rasthali,No Formal Education,No,No Loan,0,0
+5004,Tirunelveli,72,Female,22,0.3,Drip Irrigation,90000.0,high,Yes,Monthly,Poovan,Diploma,No,Loan Repaid,0,0
+5005,Unknown,25,Male,1,3.06,Borewell Irrigation,352801.61,moderate,Yes,Weekly,Nendran,Undergraduate,No,Unknown,0,0
+5006,Vellore,43,Female,9,1.05,Canal Irrigation,198908.34,low,Yes,Weekly,Monthan,Secondary School,No,No Loan,0,0
+5007,Tirunelveli,41,Male,13,3.81,Drip Irrigation,619876.71,high,Yes,Weekly,Nendran,No Formal Education,Yes,Active Loan,0,0
+5008,Trichy,56,Male,33,2.29,Canal Irrigation,491562.93,low,Yes,Daily,Poovan,No Formal Education,No,Active Loan,0,0
+5009,Villupuram,28,Male,10,4.55,Sprinkler Irrigation,942802.97,high,Yes,Weekly,Poovan,Primary School,No,Unknown,0,0
+5010,Karur,61,Male,39,4.26,Canal Irrigation,988327.7,low,Yes,Daily,Robusta,Higher Secondary,Yes,Loan Repaid,0,0
+5011,Tirunelveli,34,Male,13,2.9,Drip Irrigation,641646.02,high,No,Monthly,Rasthali,Diploma,No,Loan Repaid,0,0
+5012,Coimbatore,67,Male,30,1.58,Borewell Irrigation,505857.75,low,Yes,Unknown,Monthan,Diploma,Yes,Active Loan,0,0
+5013,Erode,60,Female,1,0.3,Sprinkler Irrigation,90000.0,moderate,Yes,Monthly,Monthan,Secondary School,No,Active Loan,0,0
+5014,Vellore,37,Male,10,2.99,Sprinkler Irrigation,466753.33,low,Yes,Weekly,Nendran,Primary School,No,Loan Repaid,0,0
+5015,Unknown,36,Male,8,1.65,Canal Irrigation,160888.13,moderate,No,Monthly,Rasthali,Undergraduate,No,Active Loan,0,0
+5016,Tirunelveli,55,Female,2,1.27,Sprinkler Irrigation,90000.0,moderate,No,Rarely,Poovan,Secondary School,No,Unknown,0,0
+5017,Namakkal,56,Female,23,0.3,Canal Irrigation,90697.54,low,Yes,Rarely,Robusta,No Formal Education,Yes,Loan Repaid,0,0
+5018,Karur,37,Male,15,3.21,Canal Irrigation,598618.24,moderate,Yes,Daily,Unknown,Secondary School,Yes,No Loan,0,0
+5019,Vellore,37,Male,2,1.58,Borewell Irrigation,264158.61,high,Yes,Daily,Nendran,Diploma,No,No Loan,0,0
+5020,Trichy,23,Male,3,0.56,Borewell Irrigation,133043.96,low,Yes,Daily,Nendran,Secondary School,No,No Loan,0,0
+5021,Salem,57,Male,11,0.97,Borewell Irrigation,90000.0,low,Yes,Daily,Rasthali,Higher Secondary,No,No Loan,0,0
+5022,Karur,58,Female,8,1.35,Drip Irrigation,375716.9,low,Yes,Rarely,Nendran,Secondary School,No,Loan Repaid,0,0
+5023,Coimbatore,31,Female,7,2.19,Sprinkler Irrigation,296206.96,low,Yes,Rarely,Rasthali,Undergraduate,No,Active Loan,0,0
+5024,Salem,42,Male,10,4.77,Sprinkler Irrigation,1040866.69,low,No,Rarely,Poovan,No Formal Education,Yes,Active Loan,0,0
+5025,Dindigul,48,Male,19,3.43,Rain-fed,1020835.4,low,Yes,Rarely,Robusta,No Formal Education,Yes,Loan Repaid,0,0
+5026,Salem,53,Male,25,0.95,Canal Irrigation,142111.7,moderate,Yes,Weekly,Rasthali,Primary School,No,No Loan,0,0
+5027,Namakkal,58,Female,6,3.83,Canal Irrigation,830026.34,unknown,No,Rarely,Nendran,Undergraduate,Yes,Loan Repaid,0,0
+5028,Villupuram,59,Female,38,3.06,Drip Irrigation,882109.38,low,Yes,Daily,Monthan,No Formal Education,Yes,Active Loan,0,0
+5029,Vellore,56,Female,15,3.17,Rain-fed,982067.8,low,Yes,Weekly,Red Banana,Primary School,No,Loan Repaid,0,0
+5030,Thoothukudi,32,Female,13,3.81,Sprinkler Irrigation,465689.245,low,Yes,Weekly,Monthan,Primary School,No,Loan Repaid,0,0
+5031,Thanjavur,53,Male,26,1.61,Rain-fed,377052.49,high,Yes,Monthly,Monthan,Diploma,No,Loan Repaid,0,0
+5032,Karur,25,Male,2,1.96,Rain-fed,165359.36,moderate,Yes,Monthly,Monthan,Unknown,No,No Loan,0,0
+5033,Dindigul,49,Male,13,3.72,Borewell Irrigation,931104.31,moderate,Yes,Daily,Poovan,No Formal Education,No,Active Loan,0,0
+5034,Kanchipuram,51,Male,28,2.67,Drip Irrigation,508390.63,low,Yes,Daily,Robusta,Secondary School,No,No Loan,0,0
+5035,Erode,43,Male,20,0.86,Canal Irrigation,262409.05,low,Yes,Monthly,Rasthali,Higher Secondary,Yes,No Loan,0,0
+5036,Namakkal,50,Male,19,2.82,Canal Irrigation,386827.37,moderate,No,Never,Monthan,Primary School,No,No Loan,0,0
+5037,Cuddalore,56,Male,16,3.53,Canal Irrigation,829159.28,low,No,Never,Nendran,Higher Secondary,No,No Loan,0,0
+5038,Coimbatore,35,Male,10,0.3,Canal Irrigation,150917.8,low,Yes,Weekly,Nendran,No Formal Education,No,Active Loan,0,0
+5039,Namakkal,61,Female,43,2.74,Drip Irrigation,503624.29,moderate,Yes,Daily,Monthan,Primary School,No,Active Loan,0,0
+5040,Karur,51,Male,33,2.12,Sprinkler Irrigation,218218.87,low,Yes,Daily,Red Banana,No Formal Education,No,No Loan,0,0
+5041,Thoothukudi,42,Male,9,3.37,Canal Irrigation,474780.68,moderate,Yes,Rarely,Nendran,Primary School,Yes,No Loan,0,0
+5043,Erode,66,Female,22,2.0,Borewell Irrigation,316600.3,moderate,Yes,Monthly,Unknown,Primary School,No,Active Loan,0,0
+5044,Erode,61,Male,15,1.22,Unknown,132838.23,moderate,Yes,Monthly,Red Banana,Primary School,No,No Loan,0,0
+5045,Villupuram,40,Male,13,4.52,Sprinkler Irrigation,950497.58,low,Yes,Weekly,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5046,Namakkal,25,Female,1,2.92,Rain-fed,336925.24,low,Yes,Weekly,Robusta,Diploma,Yes,No Loan,0,0
+5047,Kanchipuram,54,Male,19,2.48,Borewell Irrigation,663475.46,moderate,Yes,Weekly,Poovan,Higher Secondary,No,Active Loan,0,0
+5048,Erode,27,Female,6,1.34,Drip Irrigation,380204.61,high,No,Monthly,Robusta,Primary School,No,Active Loan,0,0
+5049,Namakkal,42,Female,21,1.04,Sprinkler Irrigation,138852.68,low,Yes,Weekly,Red Banana,Undergraduate,No,Active Loan,0,0
+5050,Namakkal,46,Male,13,2.48,Canal Irrigation,558498.16,moderate,Yes,Daily,Robusta,Undergraduate,Yes,No Loan,0,0
+5051,Vellore,37,Male,6,2.51,Sprinkler Irrigation,225935.6,high,No,Rarely,Rasthali,Diploma,No,Unknown,0,0
+5052,Vellore,71,Male,28,3.47,Canal Irrigation,1048312.96,moderate,Yes,Rarely,Poovan,Primary School,No,Unknown,0,0
+5053,Karur,55,Male,14,2.03,Drip Irrigation,432209.77,moderate,Yes,Monthly,Robusta,Higher Secondary,No,No Loan,0,0
+5054,Salem,58,Male,9,2.08,Rain-fed,189171.82,low,Yes,Daily,Robusta,Undergraduate,No,Loan Repaid,0,0
+5055,Kanchipuram,72,Female,43,3.73,Unknown,896996.89,low,Yes,Weekly,Nendran,Diploma,No,Loan Repaid,0,0
+5056,Namakkal,70,Female,1,1.03,Rain-fed,306584.27,unknown,No,Rarely,Monthan,Higher Secondary,Yes,Loan Repaid,0,0
+5057,Namakkal,52,Male,22,1.5,Borewell Irrigation,302501.16,high,Yes,Daily,Rasthali,Primary School,No,No Loan,0,0
+5058,Thoothukudi,27,Female,2,2.8,Borewell Irrigation,539684.97,high,Yes,Daily,Poovan,Higher Secondary,No,Active Loan,0,0
+5059,Madurai,52,Male,8,0.3,Sprinkler Irrigation,90000.0,high,Yes,Daily,Nendran,Unknown,Yes,Loan Repaid,0,0
+5060,Karur,37,Male,10,4.25,Rain-fed,654422.61,low,Yes,Daily,Nendran,No Formal Education,No,No Loan,0,0
+5061,Vellore,68,Male,15,1.77,Sprinkler Irrigation,343148.9,moderate,Yes,Weekly,Nendran,Undergraduate,No,Loan Repaid,0,0
+5062,Villupuram,27,Male,4,1.8,Borewell Irrigation,462663.19999999995,low,No,Monthly,Red Banana,Diploma,No,Active Loan,0,0
+5063,Tirunelveli,49,Female,28,4.55,Borewell Irrigation,876852.25,low,Yes,Monthly,Poovan,Higher Secondary,No,Active Loan,0,0
+5064,Erode,54,Male,35,3.87,Rain-fed,409044.12,moderate,No,Never,Unknown,Undergraduate,No,Loan Repaid,0,0
+5065,Karur,71,Male,31,3.31,Borewell Irrigation,649047.19,high,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5066,Vellore,29,Female,1,0.34,Borewell Irrigation,90000.0,moderate,Yes,Daily,Poovan,Higher Secondary,No,Active Loan,0,0
+5067,Madurai,69,Male,4,0.75,Rain-fed,192598.61,low,No,Never,Unknown,Secondary School,No,Unknown,0,0
+5068,Vellore,27,Male,9,2.77,Borewell Irrigation,421483.04,moderate,Yes,Rarely,Nendran,Primary School,No,No Loan,0,0
+5069,Madurai,36,Female,15,2.12,Sprinkler Irrigation,456443.38,high,Yes,Rarely,Monthan,Diploma,No,No Loan,0,0
+5071,Coimbatore,67,Male,23,1.43,Sprinkler Irrigation,452278.18,low,Yes,Daily,Poovan,Undergraduate,No,Active Loan,0,0
+5072,Cuddalore,65,Male,14,3.58,Canal Irrigation,654890.38,low,Yes,Rarely,Robusta,Diploma,No,Active Loan,0,0
+5073,Thanjavur,38,Male,11,2.61,Borewell Irrigation,372450.37,low,Yes,Rarely,Unknown,Undergraduate,No,Active Loan,0,0
+5074,Tirunelveli,66,Male,46,3.89,Canal Irrigation,1088495.34,low,Yes,Daily,Nendran,Diploma,No,No Loan,0,0
+5075,Tirunelveli,28,Male,3,1.33,Drip Irrigation,261576.97,moderate,Yes,Daily,Rasthali,Secondary School,No,Active Loan,0,0
+5076,Madurai,27,Male,9,2.16,Borewell Irrigation,396372.5,moderate,Yes,Weekly,Rasthali,Primary School,No,No Loan,0,0
+5077,Dindigul,68,Male,36,1.25,Borewell Irrigation,226317.91,moderate,Yes,Weekly,Robusta,Primary School,No,Loan Repaid,0,0
+5078,Madurai,44,Male,17,0.96,Rain-fed,231891.9,high,No,Rarely,Monthan,No Formal Education,No,No Loan,0,0
+5079,Thoothukudi,47,Female,21,3.0,Borewell Irrigation,612864.66,high,No,Rarely,Rasthali,No Formal Education,Yes,Active Loan,0,0
+5080,Salem,35,Male,9,3.51,Borewell Irrigation,627997.43,high,Yes,Weekly,Rasthali,Secondary School,No,Active Loan,0,0
+5081,Trichy,38,Male,2,1.6,Sprinkler Irrigation,340135.87,high,Yes,Daily,Unknown,Diploma,No,Active Loan,0,0
+5082,Erode,30,Male,7,1.94,Drip Irrigation,489604.2,moderate,Yes,Weekly,Robusta,Undergraduate,No,Loan Repaid,0,0
+5083,Tirunelveli,59,Male,35,3.7,Canal Irrigation,883399.75,unknown,Yes,Monthly,Poovan,Unknown,No,Loan Repaid,0,0
+5084,Kanchipuram,52,Male,33,4.65,Rain-fed,728590.05,high,Yes,Weekly,Monthan,Undergraduate,No,Active Loan,0,0
+5085,Namakkal,59,Male,11,2.04,Drip Irrigation,399631.01,low,Yes,Daily,Poovan,Secondary School,No,Unknown,0,0
+5086,Tirunelveli,39,Female,3,0.36,Rain-fed,90000.0,low,Yes,Weekly,Red Banana,No Formal Education,Yes,Active Loan,0,0
+5087,Karur,43,Male,16,1.25,Sprinkler Irrigation,297747.87,moderate,Yes,Weekly,Monthan,Secondary School,No,Loan Repaid,0,0
+5088,Tirunelveli,41,Male,8,2.3,Canal Irrigation,514549.2,low,Yes,Monthly,Rasthali,Diploma,No,Active Loan,0,0
+5089,Dindigul,54,Female,32,3.15,Sprinkler Irrigation,576898.8,moderate,No,Unknown,Monthan,Secondary School,No,No Loan,0,0
+5090,Salem,30,Male,6,1.27,Canal Irrigation,239565.45,high,No,Rarely,Red Banana,No Formal Education,Yes,No Loan,0,0
+5091,Unknown,30,Female,6,1.85,Drip Irrigation,470469.29,moderate,Yes,Daily,Poovan,Secondary School,No,No Loan,0,0
+5092,Kanchipuram,62,Male,28,4.29,Sprinkler Irrigation,657054.0,moderate,Yes,Monthly,Rasthali,Higher Secondary,No,Active Loan,0,0
+5093,Tirunelveli,47,Female,25,1.84,Canal Irrigation,185085.2,low,Yes,Monthly,Nendran,Primary School,No,No Loan,0,0
+5094,Madurai,40,Female,8,1.16,Borewell Irrigation,234527.21,low,No,Rarely,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5095,Thoothukudi,53,Female,1,1.11,Rain-fed,255030.84,moderate,Yes,Monthly,Poovan,Diploma,No,Active Loan,0,0
+5096,Villupuram,67,Male,10,2.11,Borewell Irrigation,325899.63,high,Yes,Weekly,Robusta,No Formal Education,No,Loan Repaid,0,0
+5097,Cuddalore,66,Male,41,3.38,Rain-fed,695850.25,moderate,Yes,Daily,Poovan,Primary School,No,No Loan,0,0
+5098,Trichy,29,Male,1,1.78,Sprinkler Irrigation,90000.0,moderate,No,Monthly,Monthan,Secondary School,No,Active Loan,0,0
+5099,Kanchipuram,23,Male,2,1.26,Canal Irrigation,206309.75,high,No,Never,Nendran,Diploma,No,Unknown,0,0
+5100,Tirunelveli,59,Male,22,1.97,Drip Irrigation,444014.95,low,Yes,Rarely,Rasthali,Undergraduate,No,Active Loan,0,0
+5101,Karur,37,Male,1,2.38,Rain-fed,510154.73,low,Yes,Monthly,Nendran,Unknown,No,Loan Repaid,0,0
+5102,Cuddalore,68,Male,9,4.5,Unknown,749165.24,high,Yes,Weekly,Monthan,No Formal Education,No,Loan Repaid,0,0
+5103,Villupuram,33,Male,14,2.05,Drip Irrigation,361267.15,high,Yes,Daily,Nendran,Primary School,No,Active Loan,0,0
+5104,Salem,55,Male,10,1.8,Canal Irrigation,373701.9,high,Yes,Weekly,Nendran,Higher Secondary,Yes,No Loan,0,0
+5105,Thanjavur,31,Male,12,1.87,Sprinkler Irrigation,354743.06,moderate,Yes,Rarely,Poovan,Undergraduate,No,Loan Repaid,0,0
+5106,Namakkal,56,Male,27,2.12,Drip Irrigation,603070.75,low,Yes,Rarely,Poovan,Higher Secondary,No,No Loan,0,0
+5107,Coimbatore,57,Male,27,2.25,Canal Irrigation,415677.51,low,Yes,Daily,Nendran,Secondary School,No,Loan Repaid,0,0
+5108,Madurai,61,Male,1,0.74,Drip Irrigation,241187.57,high,Yes,Weekly,Red Banana,No Formal Education,No,Unknown,0,0
+5109,Trichy,72,Male,4,2.74,Drip Irrigation,669662.22,low,Yes,Weekly,Unknown,Higher Secondary,No,Loan Repaid,0,0
+5110,Thoothukudi,27,Male,3,0.71,Sprinkler Irrigation,129844.1,moderate,Yes,Monthly,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5111,Kanchipuram,28,Male,1,0.3,Unknown,90000.0,moderate,No,Rarely,Nendran,Higher Secondary,No,Active Loan,0,0
+5112,Dindigul,70,Male,34,2.57,Drip Irrigation,593553.45,high,Yes,Daily,Robusta,Diploma,Yes,No Loan,0,0
+5113,Trichy,51,Male,8,2.97,Canal Irrigation,592333.52,high,No,Rarely,Nendran,Higher Secondary,No,No Loan,0,0
+5114,Karur,51,Female,18,1.18,Canal Irrigation,219101.12,low,Yes,Weekly,Poovan,Higher Secondary,No,No Loan,0,0
+5115,Unknown,30,Male,7,0.3,Canal Irrigation,90069.65,high,Yes,Daily,Robusta,Secondary School,No,Active Loan,0,0
+5116,Thoothukudi,42,Female,18,0.3,Canal Irrigation,219161.75,low,No,Never,Monthan,Unknown,Yes,Loan Repaid,0,0
+5117,Tirunelveli,47,Male,23,2.12,Drip Irrigation,493670.21,moderate,Yes,Monthly,Robusta,Higher Secondary,No,Active Loan,0,0
+5118,Cuddalore,47,Male,1,1.93,Canal Irrigation,306153.7,low,Yes,Unknown,Red Banana,Unknown,No,Active Loan,0,0
+5119,Unknown,48,Male,1,2.78,Drip Irrigation,469570.93,high,Yes,Weekly,Red Banana,Diploma,No,No Loan,0,0
+5120,Coimbatore,56,Male,26,3.25,Rain-fed,800287.95,moderate,Yes,Weekly,Robusta,Undergraduate,No,No Loan,0,0
+5121,Kanchipuram,63,Male,7,2.13,Borewell Irrigation,552506.85,low,Yes,Unknown,Poovan,Undergraduate,No,Loan Repaid,0,0
+5122,Thanjavur,49,Female,20,2.6,Canal Irrigation,527921.83,moderate,Yes,Daily,Nendran,Higher Secondary,No,No Loan,0,0
+5123,Erode,52,Male,30,3.22,Unknown,429820.3,moderate,Yes,Daily,Poovan,Secondary School,No,Active Loan,0,0
+5124,Erode,52,Female,18,2.98,Canal Irrigation,410582.24,moderate,Yes,Monthly,Poovan,Secondary School,No,Active Loan,0,0
+5125,Cuddalore,28,Female,9,0.3,Sprinkler Irrigation,94557.97,moderate,No,Rarely,Monthan,No Formal Education,No,Loan Repaid,0,0
+5126,Karur,41,Male,9,4.1,Rain-fed,729217.29,moderate,No,Rarely,Robusta,No Formal Education,Yes,Loan Repaid,0,0
+5127,Villupuram,27,Male,3,0.8,Drip Irrigation,90000.0,high,Yes,Weekly,Nendran,Undergraduate,No,No Loan,0,0
+5128,Karur,25,Male,4,2.55,Rain-fed,369639.33,moderate,Yes,Monthly,Unknown,No Formal Education,No,Active Loan,0,0
+5129,Namakkal,67,Female,8,2.53,Borewell Irrigation,429339.73,high,Yes,Weekly,Nendran,Diploma,No,Loan Repaid,0,0
+5130,Salem,36,Male,15,2.12,Rain-fed,775082.74,high,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5131,Tirunelveli,66,Male,44,3.25,Rain-fed,550698.16,moderate,Yes,Monthly,Poovan,Undergraduate,No,No Loan,0,0
+5132,Tirunelveli,62,Male,34,2.71,Drip Irrigation,623115.2,unknown,Yes,Monthly,Poovan,Undergraduate,No,Active Loan,0,0
+5133,Karur,65,Male,37,4.17,Borewell Irrigation,973310.22,low,Yes,Weekly,Poovan,Primary School,No,Active Loan,0,0
+5134,Salem,45,Male,1,2.3,Drip Irrigation,475885.36,unknown,Yes,Daily,Monthan,Undergraduate,Yes,No Loan,0,0
+5135,Trichy,44,Male,18,3.68,Borewell Irrigation,673399.91,low,Yes,Weekly,Unknown,Higher Secondary,No,Loan Repaid,0,0
+5136,Tirunelveli,23,Male,4,0.3,Rain-fed,90000.0,high,Yes,Daily,Robusta,Higher Secondary,No,No Loan,0,0
+5137,Vellore,53,Female,1,3.23,Sprinkler Irrigation,375126.15,low,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5138,Vellore,52,Male,11,0.36,Sprinkler Irrigation,90000.0,moderate,Yes,Monthly,Rasthali,Higher Secondary,Yes,Loan Repaid,0,0
+5139,Erode,60,Male,37,4.5,Borewell Irrigation,686332.4,low,Yes,Weekly,Rasthali,Diploma,No,Active Loan,0,0
+5140,Namakkal,61,Female,32,2.12,Sprinkler Irrigation,296326.82,high,Yes,Daily,Nendran,Undergraduate,No,Active Loan,0,0
+5141,Namakkal,43,Male,23,0.92,Canal Irrigation,241491.22,high,No,Monthly,Red Banana,Secondary School,No,No Loan,0,0
+5142,Dindigul,27,Female,8,0.3,Canal Irrigation,90000.0,moderate,Yes,Daily,Robusta,Diploma,No,Active Loan,0,0
+5143,Thoothukudi,72,Male,10,1.47,Rain-fed,291370.01,high,No,Rarely,Rasthali,Higher Secondary,No,No Loan,0,0
+5144,Tirunelveli,52,Female,1,0.3,Rain-fed,174585.16,high,Yes,Weekly,Monthan,Higher Secondary,Yes,Active Loan,0,0
+5145,Tirunelveli,37,Male,10,0.31,Rain-fed,95560.18,moderate,Yes,Daily,Red Banana,Secondary School,No,No Loan,0,0
+5146,Coimbatore,64,Male,6,0.45,Canal Irrigation,161380.63,high,Yes,Weekly,Red Banana,Secondary School,No,Active Loan,0,0
+5147,Vellore,31,Female,13,3.17,Drip Irrigation,440788.72,low,No,Never,Monthan,Undergraduate,No,Active Loan,0,0
+5148,Dindigul,63,Male,36,0.63,Rain-fed,318631.72,low,No,Never,Poovan,Diploma,No,Active Loan,0,0
+5149,Salem,38,Male,14,2.12,Rain-fed,445531.16,moderate,Yes,Weekly,Nendran,Diploma,No,No Loan,0,0
+5150,Villupuram,55,Male,36,3.13,Canal Irrigation,737835.05,moderate,Yes,Weekly,Robusta,Higher Secondary,Yes,Active Loan,0,0
+5151,Erode,57,Female,22,3.3,Canal Irrigation,514562.15,low,Yes,Monthly,Robusta,Diploma,No,Loan Repaid,0,0
+5152,Salem,41,Male,21,1.55,Sprinkler Irrigation,475287.75,moderate,Yes,Rarely,Red Banana,Higher Secondary,No,Active Loan,0,0
+5153,Karur,46,Male,10,1.73,Canal Irrigation,469213.92,high,Yes,Rarely,Nendran,Undergraduate,Yes,No Loan,0,0
+5154,Karur,71,Female,28,1.77,Rain-fed,392902.89,low,Yes,Daily,Robusta,Undergraduate,No,Loan Repaid,0,0
+5155,Karur,65,Male,7,2.19,Drip Irrigation,373237.34,low,Yes,Monthly,Rasthali,Diploma,Yes,No Loan,0,0
+5156,Cuddalore,44,Female,11,3.35,Drip Irrigation,902920.48,low,Yes,Daily,Monthan,Higher Secondary,No,Active Loan,0,0
+5157,Coimbatore,23,Female,3,0.41,Rain-fed,122800.52,high,Yes,Unknown,Nendran,Higher Secondary,No,No Loan,0,0
+5158,Villupuram,60,Male,29,4.31,Drip Irrigation,1072474.77,high,Yes,Weekly,Rasthali,Primary School,No,Active Loan,0,0
+5159,Kanchipuram,60,Female,17,1.88,Borewell Irrigation,357138.27,low,Yes,Weekly,Monthan,Higher Secondary,Yes,No Loan,0,0
+5160,Kanchipuram,61,Male,4,1.64,Rain-fed,267997.94,low,No,Rarely,Robusta,Higher Secondary,No,Loan Repaid,0,0
+5161,Tirunelveli,41,Male,5,0.72,Canal Irrigation,90000.0,high,Yes,Weekly,Red Banana,No Formal Education,No,Active Loan,0,0
+5162,Thoothukudi,71,Male,29,2.21,Sprinkler Irrigation,264663.04,low,Yes,Weekly,Rasthali,Diploma,No,Active Loan,0,0
+5163,Trichy,40,Male,17,2.81,Drip Irrigation,675790.26,low,No,Never,Robusta,Secondary School,No,Active Loan,0,0
+5164,Dindigul,26,Female,1,0.3,Sprinkler Irrigation,90000.0,low,No,Never,Red Banana,No Formal Education,No,Loan Repaid,0,0
+5165,Thanjavur,45,Male,18,1.99,Canal Irrigation,508394.57,unknown,Yes,Daily,Poovan,Diploma,No,No Loan,0,0
+5166,Villupuram,54,Male,36,2.77,Canal Irrigation,585018.77,moderate,Yes,Weekly,Robusta,Higher Secondary,No,Active Loan,0,0
+5167,Trichy,54,Male,8,1.2,Borewell Irrigation,487225.01,low,Yes,Monthly,Monthan,Higher Secondary,Yes,No Loan,0,0
+5168,Villupuram,28,Male,10,1.78,Rain-fed,332397.47,moderate,Yes,Rarely,Red Banana,Primary School,Yes,No Loan,0,0
+5169,Cuddalore,62,Male,41,3.31,Unknown,811636.12,low,No,Monthly,Monthan,Primary School,Yes,Loan Repaid,0,0
+5170,Villupuram,24,Male,2,3.19,Borewell Irrigation,473002.49,high,No,Monthly,Red Banana,Primary School,Yes,No Loan,0,0
+5171,Unknown,64,Male,9,1.25,Canal Irrigation,211594.43,low,Yes,Daily,Rasthali,Primary School,Yes,Loan Repaid,0,0
+5172,Villupuram,32,Male,6,2.87,Rain-fed,445972.1,moderate,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5173,Dindigul,34,Female,9,0.3,Sprinkler Irrigation,121528.79,moderate,No,Never,Red Banana,No Formal Education,No,Active Loan,0,0
+5174,Erode,69,Male,10,1.86,Rain-fed,396027.04,moderate,Yes,Weekly,Nendran,Undergraduate,No,Loan Repaid,0,0
+5175,Salem,42,Male,4,0.41,Sprinkler Irrigation,234597.13,low,Yes,Daily,Nendran,Higher Secondary,No,No Loan,0,0
+5176,Erode,52,Male,25,2.11,Canal Irrigation,583073.5,high,Yes,Daily,Nendran,Primary School,No,Active Loan,0,0
+5177,Unknown,58,Male,17,1.1,Borewell Irrigation,271627.33,moderate,Yes,Monthly,Robusta,Unknown,No,No Loan,0,0
+5178,Trichy,65,Male,42,1.71,Sprinkler Irrigation,499522.09,moderate,Yes,Weekly,Nendran,Diploma,Yes,No Loan,0,0
+5179,Thanjavur,39,Male,9,0.71,Drip Irrigation,344120.37,low,No,Unknown,Nendran,Higher Secondary,Yes,Unknown,0,0
+5180,Thoothukudi,30,Female,11,0.3,Rain-fed,90000.0,moderate,Yes,Daily,Robusta,No Formal Education,No,Loan Repaid,0,0
+5181,Madurai,49,Female,9,1.38,Canal Irrigation,265789.6,low,Yes,Weekly,Poovan,Higher Secondary,No,No Loan,0,0
+5182,Kanchipuram,55,Male,34,2.36,Rain-fed,459912.19,low,Yes,Weekly,Monthan,Diploma,No,Unknown,0,0
+5183,Namakkal,25,Male,6,0.56,Drip Irrigation,90000.0,moderate,No,Rarely,Monthan,No Formal Education,No,Loan Repaid,0,0
+5184,Kanchipuram,59,Male,29,4.75,Drip Irrigation,794994.48,unknown,Yes,Rarely,Nendran,Secondary School,Yes,Active Loan,0,0
+5185,Dindigul,51,Male,18,2.72,Rain-fed,629708.2,high,Yes,Monthly,Monthan,No Formal Education,No,Active Loan,0,0
+5186,Vellore,41,Female,20,0.3,Borewell Irrigation,90000.0,moderate,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5187,Coimbatore,47,Female,7,3.14,Drip Irrigation,766548.5,low,Yes,Weekly,Unknown,Primary School,No,Loan Repaid,0,0
+5188,Karur,29,Male,3,0.3,Unknown,103751.17,high,Yes,Rarely,Poovan,Higher Secondary,No,Active Loan,0,0
+5189,Villupuram,54,Female,28,2.05,Canal Irrigation,530554.91,low,No,Monthly,Nendran,No Formal Education,No,Active Loan,0,0
+5190,Salem,39,Female,1,1.99,Canal Irrigation,226830.67,moderate,Yes,Daily,Robusta,Undergraduate,No,No Loan,0,0
+5191,Namakkal,53,Male,35,3.85,Rain-fed,966038.6,low,Yes,Weekly,Rasthali,No Formal Education,No,No Loan,0,0
+5192,Thoothukudi,25,Male,1,0.3,Canal Irrigation,90000.0,low,No,Rarely,Poovan,No Formal Education,No,Active Loan,0,0
+5193,Salem,61,Male,39,2.64,Borewell Irrigation,590889.95,moderate,Yes,Daily,Nendran,Primary School,No,No Loan,0,0
+5194,Thoothukudi,66,Male,39,2.13,Borewell Irrigation,466021.45,low,Yes,Daily,Robusta,Primary School,No,Loan Repaid,0,0
+5195,Coimbatore,52,Male,10,2.2,Rain-fed,325932.55,high,Yes,Rarely,Nendran,Diploma,No,No Loan,0,0
+5196,Salem,43,Female,23,3.49,Sprinkler Irrigation,921455.42,high,Yes,Weekly,Rasthali,Higher Secondary,No,No Loan,0,0
+5197,Namakkal,27,Female,4,1.54,Canal Irrigation,339975.94,low,Yes,Weekly,Red Banana,Undergraduate,Yes,No Loan,0,0
+5198,Kanchipuram,30,Male,6,0.3,Borewell Irrigation,90000.0,low,No,Never,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5199,Kanchipuram,29,Male,1,1.19,Borewell Irrigation,191769.25,low,Yes,Weekly,Robusta,Secondary School,No,Loan Repaid,0,0
+5200,Madurai,60,Female,33,2.62,Sprinkler Irrigation,601463.73,moderate,Yes,Weekly,Nendran,No Formal Education,No,No Loan,0,0
+5201,Villupuram,36,Male,10,3.74,Borewell Irrigation,851680.0,high,No,Monthly,Rasthali,Undergraduate,No,Active Loan,0,0
+5202,Thanjavur,25,Male,2,0.99,Borewell Irrigation,90000.0,unknown,No,Rarely,Monthan,No Formal Education,No,No Loan,0,0
+5203,Cuddalore,63,Male,5,1.69,Unknown,366792.85,low,No,Never,Nendran,Secondary School,No,Active Loan,0,0
+5204,Erode,54,Female,9,0.3,Canal Irrigation,90000.0,low,Yes,Monthly,Nendran,Undergraduate,No,Active Loan,0,0
+5205,Trichy,31,Male,1,1.58,Rain-fed,275407.09,low,Yes,Unknown,Red Banana,Diploma,No,Active Loan,0,0
+5206,Coimbatore,66,Male,8,2.28,Borewell Irrigation,482622.05,low,No,Never,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5207,Madurai,67,Male,19,1.99,Rain-fed,480255.52,high,Yes,Rarely,Monthan,Diploma,No,No Loan,0,0
+5208,Thanjavur,59,Male,26,3.76,Rain-fed,644546.5,moderate,Yes,Daily,Rasthali,Primary School,No,No Loan,0,0
+5209,Kanchipuram,30,Female,10,2.77,Borewell Irrigation,397568.01,moderate,Yes,Daily,Robusta,Primary School,No,Loan Repaid,0,0
+5210,Madurai,64,Male,37,2.34,Drip Irrigation,312628.8,unknown,Yes,Monthly,Red Banana,Diploma,No,No Loan,0,0
+5211,Coimbatore,55,Male,31,1.08,Sprinkler Irrigation,444917.49,low,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5212,Karur,29,Female,7,0.95,Borewell Irrigation,145374.9,high,Yes,Rarely,Red Banana,Unknown,No,Unknown,0,0
+5213,Karur,50,Female,6,1.19,Drip Irrigation,173988.07,moderate,Yes,Daily,Poovan,Primary School,No,No Loan,0,0
+5214,Thoothukudi,46,Male,26,2.69,Sprinkler Irrigation,564544.61,low,Yes,Monthly,Robusta,Higher Secondary,Yes,Active Loan,0,0
+5215,Villupuram,57,Male,3,0.92,Canal Irrigation,184175.93,low,Yes,Monthly,Unknown,Primary School,No,Active Loan,0,0
+5216,Thanjavur,24,Male,6,0.36,Canal Irrigation,214278.91,low,Yes,Weekly,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5217,Cuddalore,36,Female,14,2.29,Unknown,355024.12,moderate,Yes,Monthly,Rasthali,Undergraduate,No,Loan Repaid,0,0
+5218,Namakkal,68,Female,45,4.39,Drip Irrigation,414027.83,low,Yes,Rarely,Robusta,Secondary School,No,Active Loan,0,0
+5219,Coimbatore,43,Female,8,2.01,Drip Irrigation,173461.73,unknown,No,Rarely,Nendran,Secondary School,No,Active Loan,0,0
+5222,Salem,23,Male,3,1.14,Canal Irrigation,286773.79,high,No,Unknown,Poovan,Secondary School,Yes,Loan Repaid,0,0
+5223,Thanjavur,48,Male,14,3.4,Drip Irrigation,580696.15,moderate,No,Never,Robusta,Unknown,No,Loan Repaid,0,0
+5224,Thoothukudi,64,Male,31,1.23,Canal Irrigation,385616.8,high,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5225,Thoothukudi,66,Male,1,3.5,Rain-fed,430727.03,high,No,Never,Red Banana,Undergraduate,No,No Loan,0,0
+5226,Thanjavur,25,Female,7,1.94,Drip Irrigation,262500.72,high,Yes,Unknown,Poovan,Higher Secondary,No,Active Loan,0,0
+5227,Erode,70,Male,44,1.58,Sprinkler Irrigation,298663.67,low,No,Rarely,Nendran,Secondary School,No,Active Loan,0,0
+5228,Tirunelveli,40,Male,20,1.91,Canal Irrigation,490253.98,high,Yes,Daily,Monthan,No Formal Education,Yes,Unknown,0,0
+5229,Kanchipuram,57,Male,26,2.74,Rain-fed,654068.73,high,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5230,Trichy,55,Male,16,2.21,Sprinkler Irrigation,679903.76,moderate,No,Never,Unknown,Diploma,No,No Loan,0,0
+5231,Tirunelveli,49,Male,8,1.77,Canal Irrigation,530793.14,high,No,Monthly,Red Banana,Secondary School,Yes,No Loan,0,0
+5232,Trichy,47,Female,28,0.38,Canal Irrigation,90000.0,high,Yes,Monthly,Poovan,Primary School,No,Loan Repaid,0,0
+5233,Villupuram,66,Male,38,4.2,Rain-fed,742571.74,low,No,Rarely,Poovan,Diploma,No,Loan Repaid,0,0
+5234,Thoothukudi,70,Male,24,3.58,Unknown,625642.98,low,Yes,Monthly,Robusta,Unknown,No,Active Loan,0,0
+5235,Salem,64,Male,2,2.72,Sprinkler Irrigation,610012.68,low,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5236,Namakkal,36,Female,8,2.63,Canal Irrigation,728290.18,high,Yes,Weekly,Red Banana,Undergraduate,No,Loan Repaid,0,0
+5237,Karur,55,Male,20,3.48,Sprinkler Irrigation,672050.25,moderate,Yes,Weekly,Rasthali,No Formal Education,No,Loan Repaid,0,0
+5238,Coimbatore,36,Male,4,1.68,Rain-fed,182569.45,low,Yes,Weekly,Monthan,No Formal Education,No,No Loan,0,0
+5239,Karur,72,Male,4,0.87,Rain-fed,225402.41,high,Yes,Weekly,Monthan,Diploma,No,No Loan,0,0
+5240,Coimbatore,60,Female,34,0.3,Borewell Irrigation,146517.75,moderate,Yes,Monthly,Robusta,Diploma,No,No Loan,0,0
+5241,Tirunelveli,70,Male,27,1.42,Rain-fed,324077.36,moderate,Yes,Daily,Robusta,No Formal Education,No,No Loan,0,0
+5242,Namakkal,48,Male,21,0.3,Drip Irrigation,216355.71,high,Yes,Weekly,Red Banana,Undergraduate,Yes,Active Loan,0,0
+5243,Kanchipuram,54,Male,34,3.58,Rain-fed,984090.68,high,No,Never,Red Banana,Diploma,No,No Loan,0,0
+5244,Thoothukudi,41,Male,1,2.81,Borewell Irrigation,533201.35,high,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5245,Tirunelveli,62,Female,6,4.44,Rain-fed,630325.36,low,Yes,Monthly,Rasthali,Primary School,No,Loan Repaid,0,0
+5246,Salem,44,Male,1,0.3,Rain-fed,90000.0,moderate,Yes,Weekly,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5247,Thanjavur,37,Male,14,1.07,Rain-fed,174608.65,low,Yes,Weekly,Robusta,Unknown,No,Unknown,0,0
+5248,Cuddalore,62,Male,42,1.92,Sprinkler Irrigation,679704.05,unknown,Yes,Daily,Poovan,Secondary School,No,No Loan,0,0
+5249,Erode,47,Female,7,2.4,Canal Irrigation,536514.58,low,Yes,Monthly,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5250,Tirunelveli,70,Male,7,2.15,Sprinkler Irrigation,345268.49,moderate,No,Rarely,Red Banana,No Formal Education,No,No Loan,0,0
+5251,Trichy,30,Male,12,2.88,Canal Irrigation,579241.54,moderate,Yes,Daily,Poovan,Diploma,No,No Loan,0,0
+5252,Cuddalore,55,Male,5,1.38,Borewell Irrigation,361931.5,high,No,Monthly,Nendran,Higher Secondary,No,Active Loan,0,0
+5253,Karur,66,Male,21,3.85,Rain-fed,1072262.88,low,Yes,Daily,Robusta,Diploma,No,No Loan,0,0
+5254,Dindigul,26,Male,7,0.59,Drip Irrigation,90000.0,low,Yes,Monthly,Robusta,Diploma,No,No Loan,0,0
+5255,Madurai,64,Male,40,1.06,Rain-fed,366641.79,high,Yes,Monthly,Monthan,Undergraduate,No,Loan Repaid,0,0
+5256,Namakkal,61,Male,26,3.04,Sprinkler Irrigation,732475.98,high,No,Rarely,Monthan,Higher Secondary,No,Loan Repaid,0,0
+5257,Thanjavur,57,Male,29,4.98,Drip Irrigation,701866.27,high,Yes,Monthly,Red Banana,Secondary School,No,Active Loan,0,0
+5258,Coimbatore,54,Male,1,0.3,Sprinkler Irrigation,96591.56,moderate,Yes,Weekly,Nendran,No Formal Education,No,Active Loan,0,0
+5259,Kanchipuram,26,Male,3,1.8,Drip Irrigation,443509.82,unknown,Yes,Daily,Red Banana,Secondary School,No,Active Loan,0,0
+5260,Thanjavur,29,Female,2,1.94,Unknown,449411.39,low,Yes,Weekly,Red Banana,Diploma,No,No Loan,0,0
+5261,Erode,65,Female,20,0.3,Rain-fed,409044.12,low,Yes,Daily,Poovan,No Formal Education,No,Loan Repaid,0,0
+5262,Dindigul,66,Male,17,1.47,Sprinkler Irrigation,304496.88,moderate,Yes,Daily,Poovan,Undergraduate,No,Active Loan,0,0
+5263,Tirunelveli,32,Male,10,1.36,Rain-fed,296474.87,high,Yes,Weekly,Red Banana,Diploma,No,Loan Repaid,0,0
+5264,Tirunelveli,59,Male,5,2.42,Drip Irrigation,444014.95,high,Yes,Weekly,Poovan,Diploma,No,Active Loan,0,0
+5265,Trichy,63,Male,23,3.24,Rain-fed,915407.53,moderate,No,Rarely,Monthan,No Formal Education,No,Active Loan,0,0
+5266,Karur,42,Female,22,2.94,Drip Irrigation,680144.85,unknown,Yes,Monthly,Red Banana,Secondary School,No,No Loan,0,0
+5267,Villupuram,56,Male,15,2.63,Borewell Irrigation,635736.4,low,Yes,Weekly,Rasthali,Diploma,Yes,Loan Repaid,0,0
+5268,Trichy,27,Male,1,2.69,Sprinkler Irrigation,583353.8,low,Yes,Monthly,Red Banana,Undergraduate,Yes,No Loan,0,0
+5269,Vellore,39,Male,16,4.05,Borewell Irrigation,1021240.4,low,Yes,Weekly,Rasthali,Primary School,No,Active Loan,0,0
+5270,Karur,46,Male,1,1.54,Sprinkler Irrigation,267572.4,low,Yes,Daily,Rasthali,Primary School,Yes,Active Loan,0,0
+5271,Thoothukudi,28,Female,2,0.3,Sprinkler Irrigation,90000.0,low,No,Rarely,Nendran,Undergraduate,No,Loan Repaid,0,0
+5272,Namakkal,56,Male,9,1.29,Sprinkler Irrigation,416820.2,moderate,Yes,Monthly,Poovan,Higher Secondary,No,No Loan,0,0
+5273,Namakkal,70,Male,37,2.58,Borewell Irrigation,613210.54,high,Yes,Weekly,Red Banana,Primary School,Yes,Loan Repaid,0,0
+5274,Thanjavur,23,Female,3,2.12,Drip Irrigation,90000.0,low,Yes,Weekly,Robusta,Higher Secondary,No,Active Loan,0,0
+5275,Kanchipuram,38,Male,18,2.07,Drip Irrigation,596789.86,high,Yes,Weekly,Monthan,Undergraduate,No,No Loan,0,0
+5276,Thanjavur,42,Male,3,1.54,Borewell Irrigation,211751.18,high,Yes,Monthly,Robusta,Higher Secondary,No,Active Loan,0,0
+5277,Dindigul,39,Male,11,1.79,Rain-fed,202482.04,high,No,Rarely,Monthan,No Formal Education,No,Active Loan,0,0
+5278,Karur,54,Male,3,3.01,Borewell Irrigation,392362.73,high,Yes,Monthly,Nendran,No Formal Education,No,No Loan,0,0
+5279,Thanjavur,61,Male,23,3.73,Rain-fed,716562.95,high,No,Rarely,Robusta,Undergraduate,No,No Loan,0,0
+5280,Namakkal,38,Male,4,2.94,Canal Irrigation,732898.73,low,Yes,Daily,Red Banana,No Formal Education,No,Loan Repaid,0,0
+5281,Tirunelveli,54,Male,30,2.57,Sprinkler Irrigation,602980.88,moderate,Yes,Daily,Poovan,Diploma,No,No Loan,0,0
+5282,Cuddalore,60,Male,30,0.93,Drip Irrigation,213165.0,low,No,Rarely,Poovan,Undergraduate,No,Loan Repaid,0,0
+5283,Dindigul,27,Male,6,3.8,Drip Irrigation,863633.85,moderate,Yes,Monthly,Robusta,Secondary School,No,Unknown,0,0
+5284,Thoothukudi,31,Male,11,0.76,Borewell Irrigation,183211.42,low,Yes,Weekly,Unknown,Primary School,Yes,Loan Repaid,0,0
+5285,Salem,23,Male,1,1.84,Borewell Irrigation,471442.08,high,Yes,Daily,Robusta,Unknown,No,No Loan,0,0
+5286,Villupuram,50,Male,18,2.12,Unknown,458126.35,moderate,Yes,Rarely,Poovan,No Formal Education,Yes,Active Loan,0,0
+5287,Villupuram,37,Male,14,3.66,Sprinkler Irrigation,594880.35,high,Yes,Daily,Nendran,Unknown,No,Active Loan,0,0
+5288,Cuddalore,60,Female,35,4.41,Rain-fed,1068592.86,high,Yes,Weekly,Unknown,Primary School,No,Active Loan,0,0
+5289,Vellore,55,Female,3,1.23,Borewell Irrigation,220444.94,low,Yes,Monthly,Poovan,Unknown,No,No Loan,0,0
+5290,Salem,30,Female,5,4.02,Rain-fed,711093.44,high,Yes,Weekly,Red Banana,Higher Secondary,No,No Loan,0,0
+5291,Namakkal,38,Male,14,1.15,Rain-fed,228346.42,high,Yes,Weekly,Nendran,No Formal Education,Yes,Loan Repaid,0,0
+5292,Karur,47,Male,24,3.63,Drip Irrigation,664850.57,high,Yes,Weekly,Monthan,Diploma,No,Active Loan,0,0
+5293,Dindigul,50,Male,32,1.83,Canal Irrigation,528823.56,low,Yes,Monthly,Monthan,Primary School,No,No Loan,0,0
+5294,Dindigul,33,Male,6,1.93,Canal Irrigation,122581.44,high,Yes,Daily,Robusta,Primary School,No,Active Loan,0,0
+5295,Dindigul,51,Female,18,2.93,Sprinkler Irrigation,557060.25,moderate,Yes,Weekly,Poovan,Undergraduate,No,No Loan,0,0
+5296,Salem,23,Female,4,4.73,Drip Irrigation,604544.28,moderate,No,Rarely,Poovan,Diploma,No,Active Loan,0,0
+5297,Namakkal,41,Male,1,1.82,Borewell Irrigation,435790.11,moderate,Yes,Weekly,Rasthali,Higher Secondary,No,No Loan,0,0
+5298,Madurai,61,Male,35,3.1,Borewell Irrigation,829001.36,unknown,Yes,Monthly,Red Banana,Undergraduate,No,Loan Repaid,0,0
+5299,Vellore,55,Male,8,1.06,Borewell Irrigation,114381.54,low,Yes,Weekly,Nendran,Diploma,No,Loan Repaid,0,0
+5300,Erode,61,Male,32,3.88,Drip Irrigation,497522.09,low,Yes,Weekly,Monthan,Higher Secondary,No,No Loan,0,0
+5301,Trichy,24,Male,6,3.11,Drip Irrigation,596961.75,high,No,Rarely,Poovan,Secondary School,No,No Loan,0,0
+5302,Erode,67,Male,22,2.7,Rain-fed,488142.2,moderate,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5303,Erode,36,Female,18,3.63,Rain-fed,804977.43,low,No,Rarely,Monthan,No Formal Education,No,Loan Repaid,0,0
+5304,Coimbatore,62,Male,17,4.53,Canal Irrigation,945094.76,moderate,Yes,Monthly,Poovan,Secondary School,No,Loan Repaid,0,0
+5305,Thoothukudi,57,Female,21,2.84,Unknown,626636.7,high,Yes,Weekly,Robusta,Higher Secondary,No,No Loan,0,0
+5306,Karur,61,Male,38,3.36,Sprinkler Irrigation,748427.3,low,Yes,Daily,Robusta,Primary School,Yes,Active Loan,0,0
+5307,Kanchipuram,51,Female,4,2.36,Rain-fed,392033.02,unknown,No,Never,Monthan,Unknown,No,Loan Repaid,0,0
+5308,Thanjavur,38,Female,1,2.18,Canal Irrigation,416267.59,low,Yes,Weekly,Rasthali,Higher Secondary,No,Active Loan,0,0
+5309,Coimbatore,24,Female,4,1.09,Canal Irrigation,234394.29,moderate,Yes,Weekly,Rasthali,Higher Secondary,Yes,Active Loan,0,0
+5310,Salem,33,Male,13,1.3,Unknown,288686.42,moderate,No,Rarely,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5311,Karur,57,Male,23,2.46,Borewell Irrigation,693904.26,low,Yes,Unknown,Rasthali,Secondary School,No,Active Loan,0,0
+5312,Thanjavur,47,Female,23,3.12,Rain-fed,806965.01,high,No,Monthly,Red Banana,Primary School,No,No Loan,0,0
+5313,Karur,53,Male,19,1.93,Sprinkler Irrigation,241115.06,high,Yes,Rarely,Red Banana,Higher Secondary,No,No Loan,0,0
+5314,Thoothukudi,72,Male,22,1.47,Borewell Irrigation,331122.4,high,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5315,Thoothukudi,47,Male,19,2.08,Canal Irrigation,520137.34,unknown,Yes,Daily,Rasthali,No Formal Education,No,Active Loan,0,0
+5316,Coimbatore,41,Female,15,1.29,Sprinkler Irrigation,311157.95,low,Yes,Monthly,Monthan,Primary School,No,Loan Repaid,0,0
+5317,Erode,35,Female,15,0.3,Unknown,139931.04,low,Yes,Weekly,Monthan,Diploma,No,No Loan,0,0
+5318,Trichy,33,Male,7,0.3,Rain-fed,90000.0,high,Yes,Weekly,Robusta,Primary School,Yes,Active Loan,0,0
+5319,Madurai,70,Female,30,3.95,Rain-fed,875959.83,high,Yes,Daily,Poovan,Secondary School,No,Loan Repaid,0,0
+5320,Erode,27,Female,6,1.86,Borewell Irrigation,458688.74,moderate,Yes,Unknown,Monthan,Undergraduate,Yes,No Loan,0,0
+5321,Salem,55,Male,31,4.57,Unknown,932723.05,moderate,No,Rarely,Monthan,Undergraduate,No,No Loan,0,0
+5322,Salem,35,Male,10,1.15,Drip Irrigation,453389.94,moderate,Yes,Weekly,Rasthali,Undergraduate,No,Unknown,0,0
+5323,Erode,51,Male,20,2.27,Rain-fed,407506.0,high,Yes,Daily,Rasthali,Secondary School,No,Active Loan,0,0
+5324,Coimbatore,41,Male,4,0.8,Canal Irrigation,90000.0,moderate,Yes,Weekly,Red Banana,Higher Secondary,No,Active Loan,0,0
+5325,Cuddalore,32,Male,14,1.53,Canal Irrigation,398686.58,moderate,Yes,Weekly,Red Banana,Primary School,Yes,Active Loan,0,0
+5326,Trichy,63,Male,31,3.81,Canal Irrigation,756121.5,high,Yes,Weekly,Nendran,No Formal Education,No,No Loan,0,0
+5327,Salem,28,Male,1,1.8,Canal Irrigation,352255.22,moderate,Yes,Monthly,Poovan,No Formal Education,No,Active Loan,0,0
+5328,Kanchipuram,34,Male,15,3.04,Rain-fed,717535.26,low,No,Never,Monthan,Diploma,No,Active Loan,0,0
+5329,Vellore,30,Male,5,2.15,Drip Irrigation,468205.56,low,Yes,Daily,Nendran,Undergraduate,No,No Loan,0,0
+5330,Salem,66,Male,48,0.8,Borewell Irrigation,340968.81,high,Yes,Monthly,Red Banana,Higher Secondary,Yes,Loan Repaid,0,0
+5331,Unknown,51,Male,3,0.3,Canal Irrigation,121871.51,moderate,Yes,Unknown,Nendran,Diploma,No,Active Loan,0,0
+5332,Villupuram,53,Male,35,2.08,Drip Irrigation,526971.52,high,Yes,Weekly,Rasthali,Higher Secondary,No,Active Loan,0,0
+5333,Cuddalore,47,Male,13,2.01,Rain-fed,353866.07,high,Yes,Weekly,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5334,Cuddalore,61,Female,30,2.5,Canal Irrigation,746470.54,low,Yes,Rarely,Poovan,Undergraduate,No,No Loan,0,0
+5335,Cuddalore,36,Male,14,4.04,Rain-fed,920425.47,high,Yes,Weekly,Monthan,Higher Secondary,No,No Loan,0,0
+5336,Kanchipuram,70,Male,47,3.1,Drip Irrigation,510733.63,high,Yes,Daily,Red Banana,Secondary School,No,Active Loan,0,0
+5337,Tirunelveli,25,Male,6,3.2,Borewell Irrigation,748361.05,high,Yes,Monthly,Rasthali,Undergraduate,Yes,Active Loan,0,0
+5338,Vellore,53,Male,6,1.79,Drip Irrigation,365883.53,low,No,Rarely,Robusta,Diploma,No,Active Loan,0,0
+5339,Erode,44,Female,20,0.37,Canal Irrigation,294435.44,moderate,Yes,Weekly,Monthan,Primary School,No,Active Loan,0,0
+5340,Coimbatore,43,Female,4,2.71,Borewell Irrigation,305431.935,moderate,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5341,Karur,68,Male,34,3.93,Borewell Irrigation,688993.44,high,Yes,Weekly,Monthan,Diploma,No,Loan Repaid,0,0
+5342,Namakkal,37,Female,1,1.68,Rain-fed,414027.83,high,Yes,Unknown,Nendran,Secondary School,Yes,Active Loan,0,0
+5343,Vellore,65,Female,2,0.69,Rain-fed,185781.49,low,Yes,Daily,Rasthali,Primary School,No,No Loan,0,0
+5344,Namakkal,47,Male,8,2.25,Drip Irrigation,483391.15,high,No,Rarely,Robusta,Higher Secondary,No,Active Loan,0,0
+5345,Karur,68,Male,49,3.7,Borewell Irrigation,1004774.57,moderate,Yes,Monthly,Nendran,Higher Secondary,Yes,No Loan,0,0
+5346,Thoothukudi,36,Male,2,0.3,Canal Irrigation,90000.0,moderate,Yes,Unknown,Monthan,Secondary School,No,Active Loan,0,0
+5347,Erode,37,Male,3,1.59,Rain-fed,286765.05,low,No,Never,Red Banana,Undergraduate,No,Loan Repaid,0,0
+5348,Erode,33,Male,14,0.3,Rain-fed,229034.44,high,Yes,Daily,Rasthali,No Formal Education,No,No Loan,0,0
+5349,Thoothukudi,55,Male,8,3.11,Drip Irrigation,608466.82,high,No,Monthly,Nendran,Undergraduate,No,Active Loan,0,0
+5350,Salem,44,Male,24,3.43,Sprinkler Irrigation,445531.16,high,No,Never,Monthan,No Formal Education,No,Loan Repaid,0,0
+5351,Thoothukudi,57,Male,24,2.51,Drip Irrigation,465357.04,low,No,Never,Red Banana,No Formal Education,No,Loan Repaid,0,0
+5352,Dindigul,70,Male,28,4.56,Sprinkler Irrigation,1036697.92,moderate,Yes,Weekly,Poovan,Secondary School,No,Loan Repaid,0,0
+5353,Dindigul,48,Male,26,2.24,Borewell Irrigation,704207.86,moderate,Yes,Daily,Monthan,No Formal Education,No,Active Loan,0,0
+5354,Cuddalore,72,Male,7,3.73,Drip Irrigation,745198.53,moderate,Yes,Monthly,Red Banana,No Formal Education,No,Loan Repaid,0,0
+5355,Karur,69,Male,16,2.97,Sprinkler Irrigation,877643.86,moderate,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5356,Erode,37,Male,6,0.4,Drip Irrigation,90000.0,low,No,Rarely,Poovan,No Formal Education,Yes,Loan Repaid,0,0
+5357,Cuddalore,60,Female,1,0.82,Sprinkler Irrigation,132490.69,high,Yes,Weekly,Unknown,Higher Secondary,No,No Loan,0,0
+5358,Thoothukudi,51,Male,31,2.49,Drip Irrigation,506873.38,low,Yes,Weekly,Poovan,Diploma,No,Active Loan,0,0
+5359,Unknown,66,Female,22,1.4,Unknown,395785.8,high,No,Never,Robusta,Higher Secondary,No,Loan Repaid,0,0
+5360,Erode,27,Male,7,2.14,Sprinkler Irrigation,464931.63,low,Yes,Daily,Rasthali,Secondary School,Yes,Active Loan,0,0
+5361,Thanjavur,24,Female,3,2.67,Borewell Irrigation,521222.47,moderate,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5362,Dindigul,35,Male,1,2.47,Borewell Irrigation,238132.16,low,No,Never,Red Banana,Undergraduate,No,Active Loan,0,0
+5363,Erode,38,Male,19,1.8,Borewell Irrigation,555778.3,moderate,Yes,Daily,Poovan,Undergraduate,No,No Loan,0,0
+5364,Madurai,43,Male,12,2.45,Sprinkler Irrigation,559116.5,high,Yes,Unknown,Rasthali,Secondary School,Yes,Active Loan,0,0
+5365,Namakkal,47,Female,19,2.59,Canal Irrigation,450917.53,high,Yes,Monthly,Robusta,Diploma,No,No Loan,0,0
+5366,Tirunelveli,68,Male,38,2.74,Canal Irrigation,777995.43,moderate,No,Rarely,Poovan,Primary School,No,Active Loan,0,0
+5367,Villupuram,36,Male,17,1.7,Sprinkler Irrigation,302635.6,low,Yes,Weekly,Monthan,No Formal Education,No,No Loan,0,0
+5368,Salem,60,Female,17,0.3,Sprinkler Irrigation,186330.27,moderate,Yes,Monthly,Red Banana,Higher Secondary,Yes,Active Loan,0,0
+5369,Karur,69,Female,45,2.64,Sprinkler Irrigation,452514.56000000006,low,Yes,Rarely,Robusta,Primary School,Yes,No Loan,0,0
+5370,Trichy,40,Male,3,0.99,Rain-fed,160816.26,moderate,Yes,Daily,Red Banana,Unknown,Yes,No Loan,0,0
+5371,Thoothukudi,43,Male,10,1.56,Drip Irrigation,218409.13,high,No,Rarely,Rasthali,Primary School,No,Active Loan,0,0
+5372,Villupuram,43,Male,12,1.92,Rain-fed,275239.11,high,Yes,Weekly,Poovan,Diploma,No,Active Loan,0,0
+5373,Villupuram,67,Male,18,2.02,Canal Irrigation,481299.41,moderate,Yes,Weekly,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5374,Thoothukudi,35,Female,13,3.08,Rain-fed,659055.64,moderate,Yes,Weekly,Poovan,No Formal Education,No,No Loan,0,0
+5375,Kanchipuram,46,Male,25,1.62,Borewell Irrigation,480119.75,low,Yes,Weekly,Poovan,No Formal Education,No,No Loan,0,0
+5376,Dindigul,59,Female,1,2.9,Borewell Irrigation,454785.43,high,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5377,Salem,23,Male,1,3.37,Drip Irrigation,601357.22,high,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5378,Unknown,41,Male,3,0.3,Sprinkler Irrigation,165736.81,moderate,Yes,Monthly,Nendran,Undergraduate,No,No Loan,0,0
+5379,Salem,64,Female,10,1.76,Canal Irrigation,437283.21,unknown,Yes,Unknown,Robusta,Diploma,No,Active Loan,0,0
+5380,Villupuram,35,Male,1,0.63,Canal Irrigation,90000.0,low,Yes,Rarely,Rasthali,Secondary School,No,Active Loan,0,0
+5381,Unknown,34,Male,4,3.14,Rain-fed,288981.19,high,Yes,Daily,Nendran,Primary School,No,Active Loan,0,0
+5382,Cuddalore,68,Male,47,1.51,Borewell Irrigation,368779.66,moderate,Yes,Monthly,Unknown,Higher Secondary,No,Active Loan,0,0
+5383,Tirunelveli,71,Male,52,0.3,Borewell Irrigation,93871.83,low,No,Rarely,Poovan,No Formal Education,Yes,Active Loan,0,0
+5384,Coimbatore,65,Female,21,0.3,Sprinkler Irrigation,90000.0,moderate,Yes,Weekly,Poovan,No Formal Education,No,No Loan,0,0
+5385,Thanjavur,36,Male,12,0.3,Canal Irrigation,90000.0,high,Yes,Weekly,Monthan,No Formal Education,No,Active Loan,0,0
+5386,Villupuram,24,Female,1,4.34,Canal Irrigation,891403.36,moderate,No,Rarely,Poovan,Primary School,No,No Loan,0,0
+5387,Coimbatore,53,Male,16,2.2,Borewell Irrigation,184003.28,low,Yes,Weekly,Red Banana,Higher Secondary,No,Loan Repaid,0,0
+5388,Dindigul,38,Male,7,1.49,Unknown,248526.0,high,Yes,Monthly,Rasthali,Secondary School,No,No Loan,0,0
+5389,Madurai,49,Male,21,0.41,Rain-fed,140266.31,low,Yes,Daily,Red Banana,Primary School,No,Unknown,0,0
+5390,Villupuram,57,Female,2,3.01,Canal Irrigation,458110.4,moderate,Yes,Weekly,Rasthali,No Formal Education,No,Active Loan,0,0
+5391,Kanchipuram,34,Male,16,1.9,Borewell Irrigation,294195.7,moderate,Yes,Monthly,Red Banana,Primary School,No,No Loan,0,0
+5392,Vellore,25,Female,1,0.3,Borewell Irrigation,135935.58,high,Yes,Rarely,Monthan,Higher Secondary,No,Unknown,0,0
+5393,Villupuram,31,Female,9,1.07,Drip Irrigation,100790.22,high,No,Monthly,Nendran,Secondary School,No,Active Loan,0,0
+5394,Erode,25,Male,6,0.91,Drip Irrigation,168178.19,moderate,No,Monthly,Poovan,Secondary School,No,No Loan,0,0
+5395,Dindigul,50,Male,19,0.87,Canal Irrigation,236086.56,high,No,Rarely,Robusta,Primary School,Yes,Unknown,0,0
+5396,Trichy,38,Male,15,0.47,Borewell Irrigation,245000.95,low,Yes,Weekly,Monthan,No Formal Education,No,Active Loan,0,0
+5397,Karur,41,Male,2,0.31,Canal Irrigation,179076.48,high,Yes,Weekly,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5398,Coimbatore,70,Male,4,1.65,Borewell Irrigation,299705.92,low,No,Monthly,Monthan,Diploma,No,Active Loan,0,0
+5399,Madurai,30,Female,8,2.91,Drip Irrigation,573431.87,high,Yes,Daily,Red Banana,Secondary School,No,Active Loan,0,0
+5400,Namakkal,60,Male,8,1.16,Canal Irrigation,198475.58,low,Yes,Weekly,Robusta,Higher Secondary,Yes,No Loan,0,0
+5401,Karur,67,Male,33,2.67,Rain-fed,419460.03,low,Yes,Monthly,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5402,Tirunelveli,27,Male,3,0.52,Drip Irrigation,108075.64,unknown,Yes,Monthly,Robusta,No Formal Education,No,Loan Repaid,0,0
+5403,Villupuram,48,Male,21,0.76,Borewell Irrigation,380676.97,low,No,Rarely,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5404,Trichy,52,Male,18,2.81,Sprinkler Irrigation,487225.01,high,Yes,Weekly,Nendran,Primary School,No,No Loan,0,0
+5405,Madurai,48,Female,26,2.28,Canal Irrigation,494031.91,high,Yes,Weekly,Unknown,Secondary School,No,Active Loan,0,0
+5406,Cuddalore,50,Male,20,3.42,Borewell Irrigation,793449.21,moderate,Yes,Daily,Poovan,No Formal Education,No,Active Loan,0,0
+5407,Vellore,70,Male,16,0.44,Borewell Irrigation,298470.12,low,Yes,Daily,Robusta,Primary School,No,Loan Repaid,0,0
+5408,Trichy,43,Male,16,3.4,Sprinkler Irrigation,707369.54,moderate,Yes,Daily,Nendran,Undergraduate,No,Active Loan,0,0
+5409,Kanchipuram,62,Male,34,2.2,Sprinkler Irrigation,487860.77,moderate,Yes,Daily,Nendran,Higher Secondary,No,Active Loan,0,0
+5410,Namakkal,38,Female,6,0.3,Drip Irrigation,90000.0,moderate,Yes,Rarely,Poovan,Diploma,No,Active Loan,0,0
+5411,Thoothukudi,35,Male,11,2.86,Borewell Irrigation,563228.35,low,Yes,Monthly,Nendran,No Formal Education,No,No Loan,0,0
+5412,Kanchipuram,48,Male,15,1.72,Canal Irrigation,420224.94,high,Yes,Daily,Nendran,Secondary School,No,Active Loan,0,0
+5413,Unknown,58,Female,6,1.86,Drip Irrigation,193789.1,moderate,Yes,Daily,Robusta,Undergraduate,No,No Loan,0,0
+5414,Villupuram,57,Male,11,0.52,Drip Irrigation,462663.19999999995,high,Yes,Weekly,Nendran,Higher Secondary,No,No Loan,0,0
+5415,Vellore,67,Male,2,0.3,Sprinkler Irrigation,134147.43,moderate,Yes,Weekly,Poovan,Higher Secondary,No,No Loan,0,0
+5416,Tirunelveli,28,Female,10,1.32,Sprinkler Irrigation,450062.69,low,Yes,Weekly,Poovan,Primary School,No,No Loan,0,0
+5417,Villupuram,35,Female,9,1.35,Rain-fed,251924.64,high,Yes,Daily,Red Banana,Primary School,No,Loan Repaid,0,0
+5418,Salem,38,Male,15,3.13,Borewell Irrigation,652071.09,low,Yes,Unknown,Robusta,Secondary School,Yes,Active Loan,0,0
+5419,Villupuram,27,Male,8,3.56,Drip Irrigation,694570.65,high,Yes,Daily,Rasthali,Undergraduate,No,Active Loan,0,0
+5420,Erode,43,Male,14,1.78,Canal Irrigation,434854.15,moderate,Yes,Weekly,Nendran,Undergraduate,Yes,Active Loan,0,0
+5421,Namakkal,68,Male,19,2.29,Canal Irrigation,505224.06,high,Yes,Monthly,Rasthali,No Formal Education,No,No Loan,0,0
+5422,Tirunelveli,45,Male,15,1.04,Canal Irrigation,260297.94,unknown,Yes,Daily,Rasthali,Undergraduate,Yes,Active Loan,0,0
+5423,Villupuram,42,Female,12,1.5,Rain-fed,308001.64,low,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5424,Thanjavur,32,Female,3,2.12,Sprinkler Irrigation,167863.96,moderate,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5425,Trichy,52,Male,6,0.91,Unknown,175807.87,low,Yes,Weekly,Nendran,Primary School,Yes,Active Loan,0,0
+5427,Madurai,27,Male,3,1.1,Drip Irrigation,90000.0,unknown,Yes,Monthly,Rasthali,Primary School,Yes,Loan Repaid,0,0
+5428,Karur,45,Male,6,1.8,Sprinkler Irrigation,290259.57,low,Yes,Weekly,Monthan,Diploma,No,No Loan,0,0
+5429,Cuddalore,44,Male,17,1.73,Unknown,360189.57,moderate,No,Rarely,Monthan,Secondary School,No,Loan Repaid,0,0
+5430,Tirunelveli,65,Male,11,0.3,Rain-fed,137687.43,moderate,Yes,Unknown,Nendran,Primary School,No,No Loan,0,0
+5431,Karur,62,Male,21,2.71,Sprinkler Irrigation,353977.37,high,Yes,Weekly,Poovan,Primary School,No,Active Loan,0,0
+5432,Namakkal,37,Male,9,1.39,Unknown,105794.01,high,No,Rarely,Rasthali,No Formal Education,No,No Loan,0,0
+5433,Tirunelveli,53,Male,28,4.51,Sprinkler Irrigation,707393.34,unknown,Yes,Weekly,Robusta,Diploma,No,Loan Repaid,0,0
+5434,Erode,39,Male,16,1.92,Drip Irrigation,439666.35,moderate,Yes,Weekly,Monthan,Secondary School,No,No Loan,0,0
+5435,Karur,58,Male,29,4.02,Borewell Irrigation,650161.67,low,No,Rarely,Robusta,Higher Secondary,No,Unknown,0,0
+5436,Karur,51,Male,17,2.58,Unknown,721651.51,low,Yes,Monthly,Red Banana,Diploma,No,No Loan,0,0
+5437,Thanjavur,49,Male,16,1.72,Sprinkler Irrigation,153658.72,low,Yes,Monthly,Nendran,Primary School,No,Active Loan,0,0
+5438,Unknown,37,Male,14,1.07,Unknown,420046.7,moderate,Yes,Monthly,Robusta,Unknown,Yes,Active Loan,0,0
+5439,Villupuram,28,Male,6,1.85,Sprinkler Irrigation,364926.79,low,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5440,Dindigul,63,Male,16,3.31,Borewell Irrigation,830282.01,high,Yes,Monthly,Poovan,Undergraduate,No,Loan Repaid,0,0
+5441,Madurai,34,Male,12,1.41,Canal Irrigation,468349.45,high,Yes,Weekly,Nendran,Primary School,No,Active Loan,0,0
+5442,Unknown,37,Male,11,0.3,Borewell Irrigation,90000.0,low,Yes,Monthly,Rasthali,Secondary School,No,No Loan,0,0
+5443,Unknown,62,Male,24,2.14,Rain-fed,459899.8,low,Yes,Monthly,Poovan,Higher Secondary,No,Unknown,0,0
+5444,Tirunelveli,48,Male,13,4.25,Sprinkler Irrigation,807176.96,high,Yes,Weekly,Rasthali,Diploma,No,No Loan,0,0
+5445,Dindigul,25,Male,1,0.3,Drip Irrigation,181364.39,moderate,Yes,Weekly,Robusta,Higher Secondary,No,Active Loan,0,0
+5446,Coimbatore,68,Male,16,2.33,Borewell Irrigation,433152.67,high,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5447,Madurai,69,Male,30,3.52,Borewell Irrigation,937065.79,low,No,Never,Nendran,Secondary School,No,Active Loan,0,0
+5448,Trichy,42,Female,10,2.53,Canal Irrigation,365403.84,moderate,Yes,Monthly,Nendran,Unknown,No,Active Loan,0,0
+5449,Erode,33,Female,10,0.57,Sprinkler Irrigation,135958.84,high,Yes,Unknown,Poovan,Diploma,No,Loan Repaid,0,0
+5450,Dindigul,34,Female,11,3.17,Drip Irrigation,582537.89,moderate,Yes,Weekly,Rasthali,Primary School,No,No Loan,0,0
+5451,Kanchipuram,46,Male,25,3.16,Sprinkler Irrigation,667224.88,moderate,Yes,Monthly,Robusta,Higher Secondary,No,Loan Repaid,0,0
+5452,Karur,47,Male,6,3.92,Borewell Irrigation,482746.54,high,Yes,Weekly,Rasthali,Secondary School,No,Active Loan,0,0
+5453,Dindigul,53,Female,24,2.11,Rain-fed,405462.075,low,Yes,Rarely,Poovan,Primary School,Yes,No Loan,0,0
+5454,Coimbatore,64,Male,32,2.66,Rain-fed,567220.67,low,Yes,Rarely,Poovan,Diploma,No,Active Loan,0,0
+5455,Thoothukudi,45,Male,19,1.49,Borewell Irrigation,407199.48,high,Yes,Monthly,Rasthali,Diploma,No,No Loan,0,0
+5456,Erode,44,Male,25,2.49,Canal Irrigation,358965.7,moderate,Yes,Rarely,Poovan,Secondary School,No,Active Loan,0,0
+5457,Salem,55,Male,20,1.5,Drip Irrigation,341574.38,moderate,Yes,Weekly,Monthan,Diploma,No,Active Loan,0,0
+5458,Unknown,65,Male,11,0.98,Drip Irrigation,159405.92,high,Yes,Rarely,Robusta,Secondary School,No,Active Loan,0,0
+5459,Madurai,52,Male,24,1.81,Canal Irrigation,504134.16,low,Yes,Unknown,Nendran,Secondary School,No,Unknown,0,0
+5460,Villupuram,44,Female,11,3.16,Rain-fed,550333.05,high,Yes,Daily,Monthan,Primary School,No,Active Loan,0,0
+5461,Erode,53,Male,11,2.45,Canal Irrigation,577302.99,low,Yes,Weekly,Red Banana,Undergraduate,Yes,Active Loan,0,0
+5462,Vellore,23,Male,5,2.85,Canal Irrigation,435072.8,moderate,Yes,Daily,Nendran,No Formal Education,No,No Loan,0,0
+5463,Thanjavur,44,Female,12,2.01,Sprinkler Irrigation,443881.08,moderate,Yes,Unknown,Rasthali,Undergraduate,Yes,No Loan,0,0
+5464,Thanjavur,25,Male,4,1.76,Borewell Irrigation,393838.5,high,Yes,Rarely,Red Banana,Primary School,Yes,Unknown,0,0
+5465,Coimbatore,25,Male,4,2.12,Sprinkler Irrigation,97072.09,low,Yes,Weekly,Nendran,Primary School,No,No Loan,0,0
+5466,Tirunelveli,41,Male,13,0.84,Sprinkler Irrigation,293336.03,high,No,Never,Red Banana,Higher Secondary,No,Active Loan,0,0
+5467,Dindigul,25,Male,2,1.36,Drip Irrigation,90000.0,high,Yes,Unknown,Nendran,Diploma,No,Active Loan,0,0
+5468,Thanjavur,38,Male,11,1.51,Unknown,275091.16,low,Yes,Weekly,Robusta,Undergraduate,No,No Loan,0,0
+5469,Karur,32,Female,2,2.16,Drip Irrigation,538756.83,moderate,Yes,Monthly,Poovan,Higher Secondary,No,No Loan,0,0
+5470,Cuddalore,44,Male,2,1.19,Canal Irrigation,363936.44,low,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5471,Namakkal,36,Female,12,0.3,Rain-fed,90000.0,high,No,Rarely,Rasthali,Undergraduate,No,No Loan,0,0
+5472,Kanchipuram,51,Male,7,0.45,Rain-fed,90000.0,low,Yes,Weekly,Red Banana,Undergraduate,No,Loan Repaid,0,0
+5473,Vellore,60,Male,12,3.13,Unknown,729203.12,moderate,Yes,Monthly,Poovan,No Formal Education,No,Loan Repaid,0,0
+5474,Thanjavur,31,Female,8,0.89,Rain-fed,325528.99,moderate,Yes,Monthly,Monthan,Undergraduate,No,Loan Repaid,0,0
+5475,Salem,57,Female,20,2.42,Sprinkler Irrigation,445531.16,high,No,Rarely,Rasthali,Higher Secondary,No,Active Loan,0,0
+5476,Salem,55,Female,33,1.99,Sprinkler Irrigation,445531.16,low,Yes,Monthly,Nendran,Undergraduate,No,Active Loan,0,0
+5477,Madurai,24,Female,2,2.15,Drip Irrigation,407462.67,low,Yes,Monthly,Poovan,No Formal Education,No,No Loan,0,0
+5478,Karur,45,Male,18,2.51,Canal Irrigation,502397.9,moderate,Yes,Rarely,Rasthali,No Formal Education,No,Loan Repaid,0,0
+5479,Coimbatore,54,Male,24,2.82,Rain-fed,638576.91,high,No,Rarely,Nendran,Secondary School,No,No Loan,0,0
+5480,Villupuram,54,Male,8,1.02,Sprinkler Irrigation,462663.19999999995,high,Yes,Monthly,Red Banana,No Formal Education,No,No Loan,0,0
+5481,Dindigul,52,Male,1,0.3,Sprinkler Irrigation,90000.0,moderate,Yes,Weekly,Poovan,No Formal Education,No,No Loan,0,0
+5482,Namakkal,23,Female,5,1.31,Sprinkler Irrigation,256839.84,low,Yes,Weekly,Poovan,Undergraduate,No,Active Loan,0,0
+5483,Thanjavur,30,Male,11,2.36,Sprinkler Irrigation,217575.26,low,Yes,Daily,Nendran,Secondary School,No,Loan Repaid,0,0
+5484,Dindigul,41,Male,14,1.65,Borewell Irrigation,313906.02,low,No,Rarely,Rasthali,Higher Secondary,No,Unknown,0,0
+5485,Erode,64,Male,42,3.81,Drip Irrigation,745804.95,moderate,Yes,Rarely,Rasthali,Primary School,No,Active Loan,0,0
+5486,Salem,54,Female,17,4.25,Rain-fed,540205.6,low,Yes,Daily,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5487,Tirunelveli,45,Male,9,1.8,Borewell Irrigation,192216.41,moderate,Yes,Weekly,Robusta,Secondary School,No,Active Loan,0,0
+5488,Dindigul,31,Female,4,1.58,Borewell Irrigation,370783.5,high,Yes,Daily,Robusta,Secondary School,Yes,No Loan,0,0
+5489,Erode,49,Male,19,2.36,Rain-fed,432081.13,low,No,Rarely,Nendran,No Formal Education,No,No Loan,0,0
+5490,Vellore,45,Male,11,3.72,Drip Irrigation,974539.74,low,Yes,Monthly,Poovan,Higher Secondary,No,No Loan,0,0
+5491,Kanchipuram,67,Male,33,2.49,Rain-fed,583000.53,high,Yes,Monthly,Rasthali,Higher Secondary,No,Active Loan,0,0
+5492,Cuddalore,52,Male,25,3.55,Canal Irrigation,936123.29,high,Yes,Weekly,Robusta,Diploma,No,No Loan,0,0
+5493,Kanchipuram,39,Male,16,1.63,Drip Irrigation,283631.23,high,Yes,Monthly,Nendran,No Formal Education,No,Unknown,0,0
+5494,Trichy,29,Female,7,0.36,Borewell Irrigation,114364.35,moderate,No,Never,Red Banana,Undergraduate,Yes,Active Loan,0,0
+5495,Erode,32,Female,4,0.3,Rain-fed,90000.0,moderate,Yes,Weekly,Unknown,Diploma,No,Active Loan,0,0
+5496,Thoothukudi,47,Male,13,1.48,Drip Irrigation,438052.53,moderate,Yes,Daily,Rasthali,Secondary School,No,Active Loan,0,0
+5497,Karur,67,Female,37,1.4,Rain-fed,206101.04,high,Yes,Weekly,Monthan,Higher Secondary,Yes,No Loan,0,0
+5498,Salem,68,Female,39,2.56,Rain-fed,541132.67,high,Yes,Weekly,Unknown,Primary School,No,Active Loan,0,0
+5499,Cuddalore,27,Male,7,3.06,Unknown,487779.96,low,No,Monthly,Nendran,Primary School,No,Loan Repaid,0,0
+5500,Vellore,66,Male,42,3.74,Drip Irrigation,421483.04,moderate,Yes,Weekly,Rasthali,Secondary School,No,Active Loan,0,0
+5501,Villupuram,33,Female,4,0.76,Borewell Irrigation,214050.23,moderate,No,Never,Robusta,Primary School,Yes,Active Loan,0,0
+5502,Kanchipuram,23,Female,5,2.56,Drip Irrigation,291178.12,high,Yes,Monthly,Robusta,Primary School,No,Loan Repaid,0,0
+5503,Thanjavur,45,Male,3,2.19,Drip Irrigation,162766.33,low,Yes,Daily,Monthan,Secondary School,No,Active Loan,0,0
+5504,Vellore,34,Male,10,1.66,Borewell Irrigation,257581.88,high,Yes,Monthly,Rasthali,Undergraduate,No,No Loan,0,0
+5505,Dindigul,39,Male,19,1.29,Borewell Irrigation,292410.07,high,No,Never,Robusta,Higher Secondary,No,Active Loan,0,0
+5506,Tirunelveli,37,Male,5,2.36,Borewell Irrigation,551425.09,high,Yes,Rarely,Red Banana,No Formal Education,No,No Loan,0,0
+5507,Thanjavur,70,Male,19,1.43,Drip Irrigation,411093.54,moderate,Yes,Weekly,Unknown,Higher Secondary,No,Loan Repaid,0,0
+5508,Karur,33,Male,4,1.97,Drip Irrigation,401221.08,low,No,Never,Monthan,Secondary School,Yes,Active Loan,0,0
+5510,Kanchipuram,72,Male,15,2.12,Rain-fed,402019.9,moderate,Yes,Daily,Robusta,Undergraduate,No,Loan Repaid,0,0
+5511,Vellore,42,Male,18,1.77,Sprinkler Irrigation,455174.77,low,Yes,Weekly,Rasthali,No Formal Education,Yes,Loan Repaid,0,0
+5512,Madurai,59,Male,29,2.31,Canal Irrigation,431155.46,low,Yes,Monthly,Monthan,No Formal Education,No,No Loan,0,0
+5513,Thoothukudi,72,Female,40,3.25,Canal Irrigation,922719.69,unknown,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5514,Cuddalore,59,Male,33,3.95,Borewell Irrigation,1015858.08,high,Yes,Daily,Monthan,Primary School,Yes,Active Loan,0,0
+5515,Tirunelveli,53,Male,23,1.54,Borewell Irrigation,432205.54,high,Yes,Rarely,Monthan,Higher Secondary,No,No Loan,0,0
+5516,Namakkal,32,Male,9,3.16,Drip Irrigation,769471.21,low,Yes,Monthly,Monthan,Secondary School,Yes,Active Loan,0,0
+5517,Madurai,60,Male,33,3.25,Drip Irrigation,640003.89,high,No,Rarely,Nendran,Undergraduate,No,No Loan,0,0
+5518,Dindigul,52,Male,15,1.86,Drip Irrigation,581515.3,moderate,No,Rarely,Nendran,Unknown,No,Active Loan,0,0
+5519,Tirunelveli,58,Male,17,3.0,Rain-fed,444014.95,moderate,Yes,Daily,Monthan,No Formal Education,No,No Loan,0,0
+5520,Thoothukudi,31,Male,5,2.49,Borewell Irrigation,522124.44,moderate,Yes,Monthly,Poovan,Secondary School,No,Loan Repaid,0,0
+5521,Tirunelveli,61,Male,39,2.0,Sprinkler Irrigation,317723.61,moderate,Yes,Weekly,Rasthali,Secondary School,No,Active Loan,0,0
+5522,Thanjavur,46,Male,27,1.67,Rain-fed,416259.3,high,Yes,Daily,Nendran,Undergraduate,No,Loan Repaid,0,0
+5523,Namakkal,61,Male,42,1.48,Canal Irrigation,414027.83,moderate,Yes,Weekly,Nendran,Diploma,Yes,Loan Repaid,0,0
+5524,Unknown,66,Male,7,0.84,Borewell Irrigation,192368.25,moderate,Yes,Weekly,Robusta,Diploma,Yes,No Loan,0,0
+5525,Erode,54,Male,25,1.9,Rain-fed,386533.19,high,Yes,Unknown,Red Banana,No Formal Education,No,No Loan,0,0
+5526,Unknown,63,Male,5,0.49,Canal Irrigation,131437.88,high,Yes,Weekly,Rasthali,No Formal Education,Yes,Active Loan,0,0
+5527,Karur,49,Male,31,3.21,Drip Irrigation,854754.99,low,Yes,Weekly,Rasthali,Undergraduate,No,Active Loan,0,0
+5528,Thoothukudi,46,Male,25,4.86,Drip Irrigation,611596.41,moderate,Yes,Monthly,Rasthali,Primary School,No,Active Loan,0,0
+5529,Villupuram,45,Female,16,2.52,Rain-fed,619368.92,moderate,Yes,Daily,Poovan,Primary School,No,Loan Repaid,0,0
+5530,Karur,70,Male,33,0.51,Rain-fed,342297.15,low,No,Rarely,Robusta,Higher Secondary,No,Active Loan,0,0
+5531,Vellore,52,Female,10,3.5,Borewell Irrigation,452990.64,moderate,Yes,Weekly,Robusta,Primary School,No,Loan Repaid,0,0
+5532,Vellore,56,Male,23,2.67,Rain-fed,560284.04,high,No,Rarely,Robusta,Undergraduate,No,Active Loan,0,0
+5533,Namakkal,37,Male,4,2.12,Drip Irrigation,504454.9,low,Yes,Unknown,Red Banana,Higher Secondary,No,Active Loan,0,0
+5534,Madurai,34,Male,7,2.19,Drip Irrigation,414704.5,high,No,Rarely,Unknown,Undergraduate,No,Loan Repaid,0,0
+5535,Trichy,35,Male,10,3.41,Sprinkler Irrigation,734691.23,low,Yes,Daily,Poovan,No Formal Education,No,No Loan,0,0
+5536,Unknown,52,Male,6,2.85,Canal Irrigation,403696.61,high,No,Never,Monthan,Undergraduate,Yes,Loan Repaid,0,0
+5537,Salem,67,Male,31,4.67,Canal Irrigation,983296.46,high,No,Monthly,Poovan,Higher Secondary,Yes,Active Loan,0,0
+5538,Cuddalore,52,Male,20,1.82,Rain-fed,266233.59,high,No,Rarely,Robusta,Unknown,No,No Loan,0,0
+5539,Tirunelveli,47,Male,1,1.54,Canal Irrigation,270635.18,moderate,Yes,Weekly,Rasthali,No Formal Education,Yes,No Loan,0,0
+5540,Erode,72,Female,4,2.02,Canal Irrigation,565726.81,low,Yes,Monthly,Red Banana,Secondary School,No,Active Loan,0,0
+5541,Coimbatore,66,Female,9,2.05,Sprinkler Irrigation,499052.18,high,Yes,Weekly,Red Banana,Secondary School,Yes,No Loan,0,0
+5542,Coimbatore,39,Male,7,2.19,Rain-fed,561347.71,low,No,Monthly,Robusta,Primary School,No,Active Loan,0,0
+5543,Cuddalore,34,Male,4,0.3,Borewell Irrigation,96927.23,high,Yes,Weekly,Monthan,Higher Secondary,No,Active Loan,0,0
+5544,Karur,60,Female,7,2.52,Sprinkler Irrigation,556899.92,moderate,Yes,Rarely,Red Banana,Primary School,No,No Loan,0,0
+5545,Dindigul,63,Male,42,4.35,Drip Irrigation,893711.11,high,No,Rarely,Monthan,Undergraduate,No,Loan Repaid,0,0
+5546,Kanchipuram,71,Male,1,2.46,Canal Irrigation,609161.81,moderate,Yes,Weekly,Robusta,Undergraduate,No,Loan Repaid,0,0
+5547,Trichy,42,Male,23,2.3,Drip Irrigation,420075.57,moderate,No,Monthly,Monthan,Diploma,No,Loan Repaid,0,0
+5548,Tirunelveli,48,Female,20,1.9,Rain-fed,181617.15,high,Yes,Monthly,Poovan,No Formal Education,Yes,Active Loan,0,0
+5549,Tirunelveli,53,Female,11,2.67,Drip Irrigation,672380.5,moderate,Yes,Weekly,Monthan,No Formal Education,No,Active Loan,0,0
+5550,Trichy,55,Male,13,2.86,Sprinkler Irrigation,496610.7,low,Yes,Weekly,Nendran,Diploma,Yes,Active Loan,0,0
+5551,Thoothukudi,38,Female,3,0.85,Canal Irrigation,336100.93,unknown,No,Never,Rasthali,Primary School,No,Unknown,0,0
+5552,Erode,38,Male,16,3.04,Rain-fed,693590.47,high,Yes,Monthly,Monthan,Primary School,No,Active Loan,0,0
+5553,Karur,43,Female,2,1.83,Unknown,310158.92,moderate,Yes,Monthly,Red Banana,Diploma,No,Unknown,0,0
+5554,Cuddalore,33,Male,10,2.44,Borewell Irrigation,294302.71,low,Yes,Weekly,Robusta,Diploma,No,Active Loan,0,0
+5555,Thoothukudi,29,Male,1,3.37,Canal Irrigation,686302.0,low,Yes,Rarely,Poovan,No Formal Education,Yes,Loan Repaid,0,0
+5556,Kanchipuram,50,Male,27,3.3,Rain-fed,840515.08,moderate,No,Never,Poovan,Unknown,No,No Loan,0,0
+5557,Dindigul,36,Male,11,2.39,Sprinkler Irrigation,348059.88,high,Yes,Weekly,Red Banana,Undergraduate,No,Loan Repaid,0,0
+5558,Tirunelveli,55,Male,1,0.3,Sprinkler Irrigation,90000.0,high,No,Never,Monthan,Higher Secondary,No,Loan Repaid,0,0
+5559,Unknown,30,Male,12,0.39,Sprinkler Irrigation,300671.95,high,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5560,Trichy,60,Male,9,0.3,Drip Irrigation,104052.66,high,Yes,Weekly,Poovan,Higher Secondary,No,Active Loan,0,0
+5561,Vellore,68,Male,36,4.93,Drip Irrigation,1030613.19,high,No,Monthly,Poovan,Undergraduate,No,Active Loan,0,0
+5562,Vellore,59,Male,30,2.33,Borewell Irrigation,351452.87,low,No,Never,Rasthali,Higher Secondary,No,Active Loan,0,0
+5563,Thanjavur,42,Male,15,2.91,Borewell Irrigation,643446.7,unknown,Yes,Daily,Robusta,Undergraduate,Yes,Active Loan,0,0
+5564,Salem,65,Male,8,1.68,Canal Irrigation,378666.28,unknown,Yes,Rarely,Rasthali,Diploma,No,No Loan,0,0
+5565,Vellore,66,Male,3,1.25,Sprinkler Irrigation,309588.35,low,No,Unknown,Red Banana,Secondary School,No,No Loan,0,0
+5566,Cuddalore,46,Male,20,1.94,Sprinkler Irrigation,342498.36,high,Yes,Monthly,Monthan,Secondary School,No,No Loan,0,0
+5567,Kanchipuram,54,Male,9,3.29,Canal Irrigation,781120.45,high,No,Rarely,Red Banana,Secondary School,Yes,No Loan,0,0
+5568,Trichy,63,Male,37,2.6,Borewell Irrigation,593069.23,low,Yes,Daily,Robusta,Primary School,No,Loan Repaid,0,0
+5569,Erode,33,Male,7,1.57,Borewell Irrigation,252014.21,low,Yes,Rarely,Nendran,Higher Secondary,No,Active Loan,0,0
+5570,Erode,57,Female,29,1.57,Rain-fed,361806.43,moderate,Yes,Weekly,Unknown,No Formal Education,No,No Loan,0,0
+5571,Namakkal,63,Female,31,3.06,Rain-fed,563581.96,low,Yes,Weekly,Red Banana,Primary School,No,Active Loan,0,0
+5572,Kanchipuram,57,Male,31,0.3,Sprinkler Irrigation,192779.97,high,No,Rarely,Unknown,Undergraduate,No,No Loan,0,0
+5573,Cuddalore,63,Male,12,2.4,Rain-fed,580587.3,low,Yes,Weekly,Poovan,Diploma,No,No Loan,0,0
+5574,Tirunelveli,57,Male,20,1.67,Rain-fed,256709.04,moderate,Yes,Rarely,Nendran,Diploma,No,Unknown,0,0
+5575,Thoothukudi,54,Male,17,3.62,Drip Irrigation,716203.44,moderate,Yes,Daily,Nendran,Higher Secondary,No,Active Loan,0,0
+5576,Dindigul,43,Female,2,3.53,Borewell Irrigation,713146.17,high,Yes,Weekly,Monthan,Secondary School,No,No Loan,0,0
+5577,Thanjavur,64,Male,10,2.47,Drip Irrigation,644979.56,high,No,Rarely,Poovan,No Formal Education,No,Active Loan,0,0
+5578,Salem,65,Male,18,2.12,Canal Irrigation,90000.0,high,Yes,Monthly,Monthan,Primary School,Yes,Active Loan,0,0
+5579,Salem,56,Male,9,3.13,Borewell Irrigation,765381.92,high,No,Rarely,Poovan,Undergraduate,No,Active Loan,0,0
+5580,Coimbatore,45,Male,15,1.88,Borewell Irrigation,353006.96,high,Yes,Rarely,Red Banana,Primary School,No,No Loan,0,0
+5581,Dindigul,32,Male,5,2.31,Drip Irrigation,447530.65,moderate,No,Monthly,Red Banana,No Formal Education,No,Loan Repaid,0,0
+5582,Trichy,46,Male,3,1.59,Sprinkler Irrigation,307942.65,low,Yes,Daily,Red Banana,No Formal Education,No,No Loan,0,0
+5583,Vellore,71,Male,12,0.72,Rain-fed,232509.22,low,Yes,Monthly,Nendran,Diploma,No,Active Loan,0,0
+5584,Salem,66,Male,28,4.78,Canal Irrigation,1075893.74,low,No,Monthly,Robusta,Diploma,No,Active Loan,0,0
+5585,Karur,64,Male,24,0.69,Sprinkler Irrigation,309267.67,moderate,Yes,Monthly,Nendran,Higher Secondary,No,Active Loan,0,0
+5586,Namakkal,24,Male,2,2.39,Drip Irrigation,414027.83,low,Yes,Monthly,Red Banana,Diploma,Yes,Active Loan,0,0
+5587,Namakkal,64,Male,37,1.82,Sprinkler Irrigation,274757.82,moderate,Yes,Unknown,Robusta,Undergraduate,No,Loan Repaid,0,0
+5588,Namakkal,40,Male,18,1.69,Rain-fed,476939.26,high,Yes,Weekly,Poovan,Primary School,No,Unknown,0,0
+5589,Cuddalore,67,Male,1,1.35,Rain-fed,240884.89,low,Yes,Daily,Nendran,Secondary School,No,Loan Repaid,0,0
+5590,Trichy,44,Male,5,0.3,Canal Irrigation,90000.0,high,Yes,Weekly,Rasthali,Unknown,No,Loan Repaid,0,0
+5591,Erode,60,Male,23,3.7,Rain-fed,562084.83,high,Yes,Weekly,Monthan,No Formal Education,No,No Loan,0,0
+5592,Salem,59,Male,28,3.16,Drip Irrigation,445531.16,moderate,Yes,Monthly,Poovan,Secondary School,No,Active Loan,0,0
+5593,Salem,66,Male,20,1.51,Sprinkler Irrigation,386367.72,moderate,No,Never,Robusta,Primary School,No,No Loan,0,0
+5594,Erode,55,Female,33,1.48,Canal Irrigation,421071.36,low,No,Monthly,Red Banana,Primary School,No,No Loan,0,0
+5595,Salem,34,Male,11,3.64,Canal Irrigation,696598.34,low,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5596,Tirunelveli,45,Male,5,0.68,Sprinkler Irrigation,184758.43,moderate,Yes,Daily,Robusta,Diploma,No,No Loan,0,0
+5597,Namakkal,47,Male,13,4.37,Canal Irrigation,958078.61,moderate,Yes,Monthly,Rasthali,Diploma,No,Loan Repaid,0,0
+5598,Karur,31,Female,1,2.46,Sprinkler Irrigation,465929.36,low,Yes,Weekly,Poovan,No Formal Education,No,Loan Repaid,0,0
+5599,Vellore,28,Male,8,2.21,Borewell Irrigation,269394.0,moderate,Yes,Weekly,Robusta,Secondary School,No,No Loan,0,0
+5600,Coimbatore,23,Male,1,0.49,Drip Irrigation,90000.0,high,Yes,Weekly,Red Banana,No Formal Education,No,Active Loan,0,0
+5601,Cuddalore,34,Male,5,3.03,Sprinkler Irrigation,609792.31,high,Yes,Weekly,Robusta,No Formal Education,No,No Loan,0,0
+5602,Villupuram,44,Male,4,3.26,Canal Irrigation,635869.25,high,Yes,Monthly,Robusta,Diploma,No,Loan Repaid,0,0
+5603,Coimbatore,33,Female,4,0.92,Drip Irrigation,104360.23,low,Yes,Daily,Poovan,Secondary School,No,Active Loan,0,0
+5604,Tirunelveli,51,Male,10,2.4,Rain-fed,509629.71,moderate,No,Rarely,Rasthali,Primary School,No,No Loan,0,0
+5605,Thoothukudi,47,Female,10,2.35,Rain-fed,531415.39,low,Yes,Weekly,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5606,Unknown,37,Female,16,1.11,Drip Irrigation,279946.07,high,Yes,Daily,Poovan,Undergraduate,No,Active Loan,0,0
+5607,Thoothukudi,59,Female,2,2.7,Rain-fed,642895.49,high,Yes,Weekly,Unknown,No Formal Education,Yes,Active Loan,0,0
+5608,Unknown,47,Male,24,3.87,Rain-fed,810185.15,high,Yes,Weekly,Poovan,No Formal Education,No,Active Loan,0,0
+5609,Thoothukudi,49,Male,10,0.63,Canal Irrigation,154751.49,moderate,Yes,Weekly,Nendran,Undergraduate,No,Loan Repaid,0,0
+5610,Dindigul,27,Male,4,4.26,Sprinkler Irrigation,813356.1,unknown,Yes,Daily,Monthan,Undergraduate,No,No Loan,0,0
+5611,Trichy,30,Male,7,0.5,Borewell Irrigation,110033.06,moderate,Yes,Daily,Nendran,No Formal Education,No,No Loan,0,0
+5612,Salem,35,Male,4,1.92,Sprinkler Irrigation,333074.03,moderate,No,Never,Unknown,No Formal Education,No,Active Loan,0,0
+5613,Salem,55,Male,6,2.48,Rain-fed,361921.76,low,Yes,Monthly,Monthan,Undergraduate,No,Active Loan,0,0
+5614,Coimbatore,57,Male,38,2.66,Sprinkler Irrigation,781139.23,high,Yes,Weekly,Robusta,Higher Secondary,No,Unknown,0,0
+5615,Trichy,71,Male,45,1.25,Drip Irrigation,187392.8,high,Yes,Monthly,Robusta,Primary School,No,Active Loan,0,0
+5616,Villupuram,39,Male,12,1.0,Rain-fed,178168.11,low,Yes,Weekly,Robusta,Higher Secondary,No,Active Loan,0,0
+5617,Unknown,56,Male,21,1.47,Unknown,417836.05,moderate,Yes,Rarely,Rasthali,Diploma,No,Loan Repaid,0,0
+5618,Trichy,56,Male,21,3.66,Drip Irrigation,915332.11,high,Yes,Rarely,Monthan,Diploma,No,No Loan,0,0
+5619,Salem,69,Male,9,0.64,Sprinkler Irrigation,188811.56,moderate,Yes,Weekly,Robusta,Primary School,No,Active Loan,0,0
+5620,Villupuram,24,Male,3,2.12,Drip Irrigation,523772.17,high,No,Rarely,Robusta,Diploma,No,No Loan,0,0
+5621,Tirunelveli,64,Male,6,3.31,Unknown,740920.4,low,Yes,Weekly,Red Banana,No Formal Education,Yes,Loan Repaid,0,0
+5622,Thanjavur,43,Female,18,2.41,Borewell Irrigation,580524.5,moderate,Yes,Monthly,Rasthali,Primary School,No,No Loan,0,0
+5623,Kanchipuram,29,Female,5,2.0,Borewell Irrigation,268539.76,low,No,Rarely,Rasthali,Undergraduate,No,No Loan,0,0
+5624,Erode,47,Female,25,1.39,Drip Irrigation,228769.59,moderate,Yes,Monthly,Nendran,Unknown,No,No Loan,0,0
+5625,Thanjavur,28,Male,1,0.86,Sprinkler Irrigation,258113.04,moderate,Yes,Daily,Rasthali,Diploma,No,No Loan,0,0
+5626,Madurai,38,Female,2,2.99,Drip Irrigation,562330.79,high,No,Rarely,Nendran,No Formal Education,Yes,No Loan,0,0
+5627,Kanchipuram,61,Male,29,2.87,Canal Irrigation,588768.22,moderate,Yes,Rarely,Robusta,No Formal Education,Yes,No Loan,0,0
+5628,Vellore,46,Female,24,2.24,Rain-fed,362264.21,moderate,Yes,Rarely,Robusta,Diploma,No,Active Loan,0,0
+5629,Dindigul,50,Male,17,3.55,Rain-fed,658687.1,moderate,Yes,Weekly,Rasthali,Primary School,No,Active Loan,0,0
+5630,Thoothukudi,39,Male,1,2.06,Canal Irrigation,425266.03,high,Yes,Weekly,Nendran,Primary School,No,No Loan,0,0
+5631,Tirunelveli,36,Male,15,2.42,Borewell Irrigation,444014.95,low,No,Monthly,Poovan,Higher Secondary,No,No Loan,0,0
+5632,Karur,65,Female,30,2.2,Unknown,502174.58,moderate,Yes,Monthly,Poovan,Diploma,Yes,Active Loan,0,0
+5633,Thoothukudi,36,Male,6,2.73,Borewell Irrigation,611168.97,moderate,Yes,Monthly,Robusta,Higher Secondary,No,No Loan,0,0
+5634,Villupuram,34,Male,7,1.86,Rain-fed,462663.19999999995,high,Yes,Daily,Poovan,Unknown,No,Loan Repaid,0,0
+5635,Karur,61,Male,43,2.09,Canal Irrigation,224248.28,high,Yes,Weekly,Nendran,No Formal Education,No,Active Loan,0,0
+5636,Cuddalore,56,Female,24,2.0,Borewell Irrigation,498339.46,low,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5637,Kanchipuram,36,Male,3,1.75,Rain-fed,339346.49,low,Yes,Daily,Monthan,No Formal Education,Yes,Loan Repaid,0,0
+5638,Karur,57,Male,28,3.04,Rain-fed,461167.59,moderate,Yes,Monthly,Red Banana,No Formal Education,No,Active Loan,0,0
+5639,Erode,43,Male,6,3.33,Canal Irrigation,586622.7,low,Yes,Rarely,Rasthali,Undergraduate,No,No Loan,0,0
+5640,Unknown,32,Male,6,1.62,Sprinkler Irrigation,260729.28,moderate,Yes,Weekly,Unknown,Undergraduate,No,Loan Repaid,0,0
+5641,Erode,69,Male,8,0.73,Borewell Irrigation,194247.97,high,Yes,Monthly,Nendran,Primary School,No,Active Loan,0,0
+5642,Thoothukudi,42,Female,20,1.86,Unknown,455928.8,low,Yes,Daily,Nendran,Secondary School,Yes,Active Loan,0,0
+5643,Cuddalore,68,Female,5,0.3,Rain-fed,90000.0,low,Yes,Daily,Robusta,Primary School,No,No Loan,0,0
+5644,Coimbatore,37,Female,14,0.78,Sprinkler Irrigation,193209.66,high,No,Monthly,Red Banana,Undergraduate,No,No Loan,0,0
+5645,Madurai,66,Male,24,2.92,Drip Irrigation,638711.36,high,No,Monthly,Rasthali,Diploma,No,Loan Repaid,0,0
+5646,Coimbatore,53,Female,21,2.98,Rain-fed,305431.935,high,Yes,Weekly,Rasthali,Diploma,No,Loan Repaid,0,0
+5647,Vellore,31,Male,8,1.6,Canal Irrigation,349812.26,high,Yes,Monthly,Rasthali,Diploma,No,Active Loan,0,0
+5648,Cuddalore,37,Female,19,3.04,Canal Irrigation,458409.42,moderate,Yes,Weekly,Nendran,Primary School,No,No Loan,0,0
+5649,Trichy,26,Male,5,3.59,Rain-fed,609092.31,high,Yes,Monthly,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5650,Coimbatore,72,Male,33,3.48,Borewell Irrigation,305431.935,high,No,Rarely,Red Banana,Higher Secondary,Yes,No Loan,0,0
+5651,Trichy,68,Male,43,1.44,Sprinkler Irrigation,497425.54,high,Yes,Unknown,Poovan,No Formal Education,No,Active Loan,0,0
+5652,Unknown,51,Male,29,2.09,Sprinkler Irrigation,504626.89,moderate,No,Never,Poovan,Higher Secondary,Yes,Loan Repaid,0,0
+5653,Villupuram,63,Female,30,1.94,Borewell Irrigation,484853.66,low,Yes,Weekly,Nendran,Higher Secondary,Yes,Active Loan,0,0
+5654,Vellore,60,Male,29,3.81,Drip Irrigation,733633.8,moderate,Yes,Daily,Poovan,Secondary School,Yes,No Loan,0,0
+5655,Salem,59,Male,13,2.12,Sprinkler Irrigation,445531.16,moderate,Yes,Weekly,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5656,Trichy,36,Male,6,2.02,Canal Irrigation,487225.01,moderate,No,Rarely,Poovan,Undergraduate,No,No Loan,0,0
+5657,Namakkal,30,Female,10,1.46,Borewell Irrigation,306177.27,high,No,Never,Nendran,Higher Secondary,No,Active Loan,0,0
+5659,Coimbatore,31,Female,12,3.48,Sprinkler Irrigation,677946.34,low,Yes,Weekly,Red Banana,Secondary School,No,Active Loan,0,0
+5660,Madurai,23,Male,3,1.99,Borewell Irrigation,327760.75,high,Yes,Daily,Poovan,Undergraduate,No,Loan Repaid,0,0
+5661,Unknown,42,Female,8,1.36,Sprinkler Irrigation,390579.66,low,No,Rarely,Nendran,No Formal Education,No,No Loan,0,0
+5662,Cuddalore,25,Female,5,2.15,Canal Irrigation,365576.34,high,Yes,Daily,Unknown,Secondary School,No,Active Loan,0,0
+5663,Villupuram,35,Female,17,2.12,Borewell Irrigation,320349.9,high,Yes,Rarely,Robusta,No Formal Education,No,Loan Repaid,0,0
+5664,Namakkal,43,Male,8,4.3,Drip Irrigation,551449.44,high,Yes,Monthly,Red Banana,Higher Secondary,No,Active Loan,0,0
+5665,Cuddalore,34,Male,6,3.33,Borewell Irrigation,755043.7,moderate,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5666,Vellore,51,Female,25,3.46,Drip Irrigation,887309.59,low,Yes,Weekly,Nendran,Primary School,No,Active Loan,0,0
+5667,Trichy,60,Male,32,2.3,Drip Irrigation,742174.75,low,Yes,Rarely,Robusta,Diploma,No,Active Loan,0,0
+5668,Thoothukudi,48,Female,3,0.3,Borewell Irrigation,101737.32,unknown,Yes,Weekly,Nendran,Diploma,Yes,Unknown,0,0
+5669,Thoothukudi,48,Female,6,2.12,Canal Irrigation,389267.42,low,No,Rarely,Poovan,Diploma,No,No Loan,0,0
+5670,Madurai,54,Male,31,4.31,Borewell Irrigation,715171.95,moderate,Yes,Weekly,Poovan,No Formal Education,Yes,Active Loan,0,0
+5671,Thanjavur,65,Female,32,2.6,Canal Irrigation,511493.36,high,Yes,Daily,Nendran,Higher Secondary,No,Loan Repaid,0,0
+5672,Dindigul,23,Male,3,2.66,Drip Irrigation,672807.5,low,Yes,Weekly,Monthan,Undergraduate,No,Loan Repaid,0,0
+5673,Thanjavur,62,Male,7,1.51,Canal Irrigation,142880.09,moderate,Yes,Daily,Poovan,Secondary School,No,No Loan,0,0
+5674,Namakkal,52,Male,18,3.02,Canal Irrigation,406272.78,moderate,Yes,Weekly,Rasthali,Secondary School,No,No Loan,0,0
+5675,Thoothukudi,41,Male,23,1.44,Borewell Irrigation,465689.245,high,Yes,Weekly,Monthan,Secondary School,No,No Loan,0,0
+5676,Thoothukudi,69,Male,12,2.05,Sprinkler Irrigation,276073.1,low,Yes,Weekly,Rasthali,Primary School,No,Loan Repaid,0,0
+5677,Thanjavur,23,Male,2,0.3,Canal Irrigation,90000.0,low,Yes,Daily,Rasthali,Diploma,Yes,No Loan,0,0
+5678,Erode,42,Female,8,1.6,Rain-fed,432106.98,moderate,Yes,Unknown,Nendran,Diploma,Yes,Active Loan,0,0
+5679,Thoothukudi,46,Male,21,2.42,Canal Irrigation,320597.38,moderate,No,Rarely,Robusta,No Formal Education,No,Loan Repaid,0,0
+5680,Madurai,72,Male,24,2.73,Borewell Irrigation,688103.22,moderate,Yes,Weekly,Monthan,Higher Secondary,No,Loan Repaid,0,0
+5681,Dindigul,53,Male,35,2.35,Drip Irrigation,468825.88,low,Yes,Daily,Red Banana,Unknown,No,Active Loan,0,0
+5682,Thanjavur,72,Male,4,0.7,Canal Irrigation,90000.0,low,Yes,Daily,Poovan,Unknown,No,Loan Repaid,0,0
+5683,Thoothukudi,35,Male,14,4.72,Sprinkler Irrigation,698562.69,moderate,Yes,Rarely,Monthan,Undergraduate,Yes,No Loan,0,0
+5684,Erode,28,Male,2,1.9,Sprinkler Irrigation,343820.88,high,Yes,Weekly,Monthan,Primary School,Yes,No Loan,0,0
+5685,Villupuram,59,Male,26,1.93,Canal Irrigation,519469.73,high,Yes,Daily,Nendran,Secondary School,No,No Loan,0,0
+5686,Thanjavur,24,Male,6,2.7,Borewell Irrigation,684223.17,low,Yes,Rarely,Red Banana,Secondary School,No,Loan Repaid,0,0
+5687,Madurai,54,Female,22,2.22,Borewell Irrigation,644942.19,moderate,Yes,Weekly,Poovan,Higher Secondary,No,Loan Repaid,0,0
+5688,Cuddalore,49,Male,16,3.03,Canal Irrigation,398686.58,moderate,Yes,Monthly,Rasthali,No Formal Education,No,Active Loan,0,0
+5689,Thanjavur,32,Male,1,2.2,Rain-fed,225509.31,moderate,Yes,Daily,Nendran,Undergraduate,No,Active Loan,0,0
+5690,Dindigul,69,Female,36,3.95,Borewell Irrigation,788401.42,low,No,Rarely,Monthan,Undergraduate,No,No Loan,0,0
+5691,Trichy,46,Male,16,2.62,Drip Irrigation,679038.96,moderate,Yes,Daily,Red Banana,Unknown,No,Loan Repaid,0,0
+5692,Trichy,58,Male,17,1.55,Drip Irrigation,362932.36,low,Yes,Weekly,Robusta,No Formal Education,No,Active Loan,0,0
+5693,Thanjavur,42,Male,7,2.7,Canal Irrigation,389717.16,high,Yes,Weekly,Nendran,Higher Secondary,No,Active Loan,0,0
+5694,Villupuram,47,Male,14,2.12,Drip Irrigation,272501.76,low,Yes,Unknown,Rasthali,Undergraduate,Yes,Loan Repaid,0,0
+5695,Cuddalore,48,Male,16,2.45,Borewell Irrigation,322476.88,low,Yes,Monthly,Rasthali,Unknown,No,Active Loan,0,0
+5696,Thanjavur,40,Male,21,0.76,Canal Irrigation,282729.32,moderate,Yes,Weekly,Monthan,Secondary School,Yes,No Loan,0,0
+5697,Salem,67,Male,28,2.87,Drip Irrigation,476015.54,low,No,Rarely,Rasthali,Primary School,No,Active Loan,0,0
+5698,Villupuram,48,Male,7,1.42,Sprinkler Irrigation,467200.05,low,No,Rarely,Poovan,Secondary School,No,Active Loan,0,0
+5699,Villupuram,34,Female,2,1.35,Borewell Irrigation,240306.89,high,No,Rarely,Red Banana,Secondary School,No,No Loan,0,0
+5700,Salem,56,Male,3,2.4,Rain-fed,548878.25,moderate,Yes,Weekly,Red Banana,Secondary School,Yes,Active Loan,0,0
+5701,Thoothukudi,50,Male,10,3.08,Sprinkler Irrigation,658418.99,low,Yes,Weekly,Red Banana,Undergraduate,No,Active Loan,0,0
+5702,Vellore,32,Female,3,2.53,Borewell Irrigation,603594.11,high,Yes,Weekly,Poovan,No Formal Education,No,No Loan,0,0
+5703,Namakkal,53,Male,31,3.51,Rain-fed,681752.84,moderate,Yes,Unknown,Nendran,No Formal Education,No,Active Loan,0,0
+5704,Madurai,53,Male,31,3.01,Canal Irrigation,522260.98,high,Yes,Monthly,Rasthali,Diploma,No,Loan Repaid,0,0
+5705,Kanchipuram,37,Male,8,2.55,Sprinkler Irrigation,330626.51,moderate,Yes,Weekly,Poovan,No Formal Education,No,Active Loan,0,0
+5706,Trichy,46,Female,9,2.73,Borewell Irrigation,461154.7,low,No,Rarely,Red Banana,Secondary School,No,Active Loan,0,0
+5707,Karur,62,Male,13,2.91,Sprinkler Irrigation,468985.94,moderate,No,Rarely,Rasthali,Higher Secondary,No,Loan Repaid,0,0
+5708,Coimbatore,35,Male,15,2.71,Rain-fed,415554.43,high,Yes,Weekly,Red Banana,Higher Secondary,Yes,No Loan,0,0
+5709,Tirunelveli,72,Male,52,4.58,Rain-fed,918057.32,low,Yes,Weekly,Robusta,Secondary School,Yes,No Loan,0,0
+5710,Thanjavur,36,Male,12,2.69,Borewell Irrigation,507111.03,high,Yes,Unknown,Red Banana,No Formal Education,No,Active Loan,0,0
+5711,Namakkal,69,Female,38,3.51,Canal Irrigation,793947.32,high,No,Never,Rasthali,No Formal Education,No,Loan Repaid,0,0
+5712,Kanchipuram,51,Male,10,2.81,Sprinkler Irrigation,458262.2,high,Yes,Monthly,Poovan,No Formal Education,No,Loan Repaid,0,0
+5713,Namakkal,23,Female,4,2.59,Drip Irrigation,382399.36,low,Yes,Daily,Rasthali,No Formal Education,No,Unknown,0,0
+5714,Kanchipuram,27,Female,9,3.12,Borewell Irrigation,412223.2,moderate,Yes,Monthly,Poovan,Diploma,No,Active Loan,0,0
+5715,Vellore,58,Male,20,4.51,Sprinkler Irrigation,787330.99,moderate,Yes,Monthly,Monthan,Secondary School,No,Loan Repaid,0,0
+5716,Erode,29,Male,4,2.39,Drip Irrigation,298447.85,low,Yes,Daily,Poovan,Undergraduate,Yes,Loan Repaid,0,0
+5717,Coimbatore,30,Male,1,1.39,Canal Irrigation,275147.89,moderate,Yes,Weekly,Rasthali,Secondary School,No,No Loan,0,0
+5719,Erode,38,Male,11,1.52,Canal Irrigation,386700.63,low,Yes,Weekly,Red Banana,Diploma,No,Active Loan,0,0
+5720,Thoothukudi,40,Male,19,1.95,Borewell Irrigation,465689.245,moderate,No,Rarely,Nendran,No Formal Education,Yes,Active Loan,0,0
+5721,Thoothukudi,65,Male,45,1.35,Unknown,358473.45,moderate,Yes,Monthly,Rasthali,Higher Secondary,No,Active Loan,0,0
+5722,Karur,32,Female,3,0.99,Canal Irrigation,291914.2,high,Yes,Weekly,Poovan,Higher Secondary,No,No Loan,0,0
+5723,Thanjavur,23,Male,5,1.07,Sprinkler Irrigation,165753.58,low,Yes,Weekly,Poovan,Higher Secondary,No,Active Loan,0,0
+5724,Thanjavur,44,Male,6,2.17,Sprinkler Irrigation,579491.96,high,No,Rarely,Red Banana,No Formal Education,No,Active Loan,0,0
+5725,Erode,57,Female,6,0.43,Sprinkler Irrigation,147615.55,high,Yes,Weekly,Rasthali,Higher Secondary,Yes,No Loan,0,0
+5726,Namakkal,24,Female,3,2.67,Rain-fed,426762.34,moderate,Yes,Monthly,Poovan,Diploma,No,Active Loan,0,0
+5727,Salem,32,Male,6,2.55,Borewell Irrigation,474357.15,high,Yes,Daily,Poovan,Undergraduate,No,No Loan,0,0
+5728,Thoothukudi,59,Male,25,5.35,Sprinkler Irrigation,1044598.45,low,Yes,Weekly,Robusta,Undergraduate,No,Loan Repaid,0,0
+5729,Dindigul,72,Male,33,2.92,Sprinkler Irrigation,504830.91,low,Yes,Monthly,Rasthali,No Formal Education,No,Active Loan,0,0
+5730,Salem,45,Male,27,0.55,Rain-fed,97508.81,low,Yes,Monthly,Robusta,Primary School,No,Active Loan,0,0
+5731,Thanjavur,70,Male,18,2.5,Rain-fed,515269.42,moderate,Yes,Weekly,Poovan,Diploma,No,Active Loan,0,0
+5732,Thoothukudi,37,Female,1,2.13,Sprinkler Irrigation,449742.79,high,Yes,Monthly,Poovan,No Formal Education,Yes,Loan Repaid,0,0
+5733,Thoothukudi,65,Female,10,1.97,Borewell Irrigation,379234.11,high,Yes,Daily,Red Banana,Undergraduate,No,Active Loan,0,0
+5734,Cuddalore,52,Male,4,1.21,Borewell Irrigation,305607.96,unknown,Yes,Weekly,Nendran,Primary School,No,Active Loan,0,0
+5735,Tirunelveli,51,Male,24,4.41,Canal Irrigation,580085.21,high,No,Rarely,Nendran,Secondary School,No,Loan Repaid,0,0
+5737,Thanjavur,58,Male,38,3.66,Rain-fed,843382.06,moderate,Yes,Unknown,Rasthali,Higher Secondary,No,Unknown,0,0
+5738,Erode,34,Male,9,2.27,Drip Irrigation,488865.37,high,Yes,Weekly,Monthan,Undergraduate,No,No Loan,0,0
+5739,Namakkal,32,Male,13,4.22,Borewell Irrigation,522378.35,high,Yes,Weekly,Nendran,Secondary School,No,Active Loan,0,0
+5740,Madurai,30,Male,9,3.22,Sprinkler Irrigation,946749.05,moderate,Yes,Weekly,Nendran,Diploma,No,Active Loan,0,0
+5741,Thanjavur,65,Male,4,1.27,Unknown,285859.14,high,Yes,Weekly,Monthan,Primary School,No,Loan Repaid,0,0
+5742,Coimbatore,37,Male,4,1.83,Rain-fed,263476.39,high,No,Rarely,Nendran,Undergraduate,No,No Loan,0,0
+5743,Dindigul,37,Male,4,1.57,Unknown,215201.48,low,Yes,Monthly,Monthan,Primary School,No,No Loan,0,0
+5744,Villupuram,36,Male,16,2.8,Canal Irrigation,644034.3,moderate,Yes,Daily,Red Banana,Undergraduate,Yes,Loan Repaid,0,0
+5745,Vellore,61,Male,36,2.09,Sprinkler Irrigation,587628.35,high,Yes,Daily,Poovan,Undergraduate,No,No Loan,0,0
+5746,Thanjavur,44,Male,25,2.4,Borewell Irrigation,355537.41,low,Yes,Daily,Red Banana,Primary School,No,Loan Repaid,0,0
+5747,Thoothukudi,24,Female,1,2.74,Unknown,559610.13,high,No,Rarely,Monthan,Unknown,No,No Loan,0,0
+5748,Erode,26,Male,8,0.87,Sprinkler Irrigation,226765.6,moderate,Yes,Daily,Monthan,Higher Secondary,No,Loan Repaid,0,0
+5749,Salem,64,Male,34,1.13,Rain-fed,341012.03,low,No,Never,Robusta,No Formal Education,Yes,No Loan,0,0
+5750,Coimbatore,38,Male,9,2.44,Borewell Irrigation,664926.64,high,No,Rarely,Nendran,Diploma,No,Active Loan,0,0
+5751,Thoothukudi,66,Male,10,3.77,Canal Irrigation,1036307.97,moderate,Yes,Monthly,Rasthali,Primary School,No,No Loan,0,0
+5752,Vellore,63,Female,35,2.27,Drip Irrigation,472665.1,moderate,Yes,Weekly,Robusta,Undergraduate,No,Loan Repaid,0,0
+5753,Madurai,72,Female,40,1.1,Borewell Irrigation,226194.28,high,Yes,Monthly,Monthan,Secondary School,Yes,Loan Repaid,0,0
+5754,Coimbatore,44,Male,17,0.44,Drip Irrigation,189531.92,moderate,Yes,Weekly,Poovan,Diploma,No,Loan Repaid,0,0
+5755,Salem,29,Male,11,1.1,Rain-fed,172635.21,high,No,Never,Nendran,Diploma,No,No Loan,0,0
+5756,Trichy,38,Male,3,1.19,Borewell Irrigation,108070.04,high,Yes,Daily,Robusta,Higher Secondary,No,Loan Repaid,0,0
+5757,Coimbatore,40,Male,5,2.07,Sprinkler Irrigation,429078.84,low,No,Rarely,Unknown,Undergraduate,No,Loan Repaid,0,0
+5758,Villupuram,32,Male,9,1.48,Canal Irrigation,277620.18,moderate,Yes,Weekly,Rasthali,No Formal Education,No,Active Loan,0,0
+5759,Namakkal,32,Female,3,0.3,Sprinkler Irrigation,114060.01,moderate,Yes,Weekly,Monthan,Higher Secondary,No,No Loan,0,0
+5760,Thoothukudi,29,Female,9,2.13,Rain-fed,557257.0,moderate,Yes,Monthly,Poovan,No Formal Education,No,No Loan,0,0
+5761,Tirunelveli,38,Male,1,1.17,Borewell Irrigation,125763.09,high,No,Rarely,Monthan,Primary School,No,Active Loan,0,0
+5762,Trichy,61,Female,33,4.55,Borewell Irrigation,1042465.99,high,No,Never,Red Banana,Primary School,No,Active Loan,0,0
+5763,Dindigul,26,Male,6,1.36,Sprinkler Irrigation,323682.19,low,Yes,Daily,Nendran,Diploma,No,Loan Repaid,0,0
+5764,Tirunelveli,68,Female,20,2.66,Drip Irrigation,449268.35,moderate,Yes,Rarely,Red Banana,No Formal Education,No,Active Loan,0,0
+5765,Cuddalore,50,Female,7,0.3,Sprinkler Irrigation,90000.0,moderate,Yes,Daily,Rasthali,Secondary School,Yes,Active Loan,0,0
+5766,Erode,27,Male,9,2.95,Drip Irrigation,749994.86,moderate,Yes,Weekly,Robusta,Undergraduate,No,Loan Repaid,0,0
+5767,Thoothukudi,56,Male,1,2.16,Borewell Irrigation,573420.49,low,Yes,Monthly,Monthan,Primary School,Yes,No Loan,0,0
+5768,Villupuram,57,Male,13,0.86,Canal Irrigation,308489.36,high,Yes,Weekly,Rasthali,Undergraduate,No,No Loan,0,0
+5769,Karur,46,Male,12,0.87,Canal Irrigation,309190.27,moderate,Yes,Weekly,Nendran,No Formal Education,No,Active Loan,0,0
+5770,Trichy,56,Male,33,2.21,Sprinkler Irrigation,413450.7,low,Yes,Monthly,Rasthali,Diploma,No,Active Loan,0,0
+5771,Coimbatore,35,Female,11,0.3,Sprinkler Irrigation,90000.0,moderate,Yes,Monthly,Poovan,Higher Secondary,No,Active Loan,0,0
+5772,Tirunelveli,67,Female,11,3.25,Canal Irrigation,808638.48,high,No,Never,Monthan,Secondary School,No,No Loan,0,0
+5773,Namakkal,24,Male,5,0.3,Canal Irrigation,183671.9,moderate,Yes,Daily,Red Banana,Secondary School,No,No Loan,0,0
+5774,Unknown,23,Male,2,0.3,Rain-fed,90000.0,low,Yes,Monthly,Nendran,Secondary School,No,Loan Repaid,0,0
+5775,Kanchipuram,65,Male,15,1.52,Rain-fed,283847.43,low,Yes,Weekly,Robusta,No Formal Education,No,Unknown,0,0
+5776,Erode,31,Male,12,3.38,Rain-fed,782996.47,high,No,Rarely,Nendran,Secondary School,No,No Loan,0,0
+5777,Erode,42,Male,9,2.07,Canal Irrigation,423897.59,high,Yes,Unknown,Nendran,Diploma,Yes,No Loan,0,0
+5778,Vellore,40,Male,4,1.32,Sprinkler Irrigation,332378.63,unknown,No,Monthly,Rasthali,Secondary School,No,Active Loan,0,0
+5779,Vellore,28,Male,10,2.06,Sprinkler Irrigation,270131.7,low,Yes,Daily,Rasthali,Diploma,No,No Loan,0,0
+5780,Kanchipuram,65,Female,13,2.62,Canal Irrigation,461562.18,high,No,Monthly,Red Banana,No Formal Education,No,No Loan,0,0
+5781,Erode,40,Male,13,1.81,Canal Irrigation,409044.12,moderate,Yes,Weekly,Rasthali,Higher Secondary,No,No Loan,0,0
+5782,Vellore,66,Male,17,2.62,Drip Irrigation,495483.31,moderate,Yes,Monthly,Monthan,Diploma,No,Active Loan,0,0
+5783,Dindigul,34,Male,9,0.89,Canal Irrigation,229371.77,high,Yes,Monthly,Monthan,Secondary School,No,Active Loan,0,0
+5784,Dindigul,66,Male,15,1.18,Rain-fed,343507.8,high,No,Never,Nendran,Secondary School,Yes,No Loan,0,0
+5785,Trichy,72,Female,14,1.79,Sprinkler Irrigation,295044.54,high,Yes,Monthly,Rasthali,No Formal Education,No,Loan Repaid,0,0
+5786,Karur,48,Female,1,1.74,Sprinkler Irrigation,443861.53,high,Yes,Weekly,Rasthali,Secondary School,No,No Loan,0,0
+5787,Thanjavur,23,Female,5,2.91,Canal Irrigation,674841.74,high,Yes,Weekly,Rasthali,Secondary School,No,Active Loan,0,0
+5788,Coimbatore,52,Male,14,2.12,Rain-fed,195050.75,high,Yes,Weekly,Nendran,No Formal Education,No,No Loan,0,0
+5789,Karur,53,Male,10,4.26,Borewell Irrigation,984246.1,unknown,Yes,Monthly,Nendran,Diploma,No,Active Loan,0,0
+5790,Dindigul,38,Male,9,1.82,Canal Irrigation,440140.65,moderate,Yes,Weekly,Rasthali,Higher Secondary,Yes,Active Loan,0,0
+5791,Dindigul,34,Male,12,0.3,Drip Irrigation,166932.72,moderate,No,Monthly,Rasthali,Undergraduate,Yes,Active Loan,0,0
+5792,Vellore,67,Male,29,3.34,Drip Irrigation,765692.57,high,Yes,Rarely,Poovan,Diploma,Yes,No Loan,0,0
+5793,Villupuram,29,Female,10,1.41,Rain-fed,202117.56,low,Yes,Monthly,Poovan,Secondary School,No,Loan Repaid,0,0
+5794,Dindigul,53,Male,12,0.5,Canal Irrigation,207936.83,low,Yes,Weekly,Monthan,Primary School,No,Active Loan,0,0
+5795,Karur,31,Male,7,3.28,Drip Irrigation,452514.56000000006,high,Yes,Monthly,Poovan,Higher Secondary,No,Active Loan,0,0
+5796,Trichy,31,Female,6,1.96,Rain-fed,453880.05,low,Yes,Monthly,Red Banana,Secondary School,No,Loan Repaid,0,0
+5797,Erode,46,Male,9,0.6,Canal Irrigation,90000.0,high,Yes,Unknown,Robusta,Secondary School,No,Loan Repaid,0,0
+5798,Unknown,63,Male,41,3.7,Sprinkler Irrigation,279946.07,high,Yes,Monthly,Nendran,Primary School,No,Loan Repaid,0,0
+5800,Karur,61,Male,5,0.98,Rain-fed,90000.0,low,Yes,Monthly,Monthan,Primary School,No,No Loan,0,0

@@ -2,12 +2,16 @@
 supabase_client.py — Supabase connection and data fetching service.
 """
 import os
+from pathlib import Path
+import pandas as pd
 import streamlit as st
 from supabase import create_client, Client
 from dotenv import load_dotenv
 
 # Load environment variables
 load_dotenv()
+
+DATA_CLEANED_DIR = Path(__file__).resolve().parent.parent.parent / "data" / "cleaned"
 
 
 @st.cache_resource
@@ -28,7 +32,14 @@ def get_supabase_client() -> Client:
 
 @st.cache_data(ttl=300)  # Cache for 5 minutes
 def fetch_table_data(_client: Client, table_name: str, limit: int = 500):
-    """Fetch data from a Supabase table with caching."""
+    """Fetch data from a local CSV in data/cleaned when available, else from Supabase."""
+    csv_path = DATA_CLEANED_DIR / f"{table_name}_cleaned.csv"
+    if csv_path.exists():
+        try:
+            df = pd.read_csv(csv_path)
+            return df.to_dict(orient="records")
+        except Exception as e:
+            st.warning(f"Could not read local CSV `{csv_path}`: {e}")
     if _client is None:
         return []
     try:

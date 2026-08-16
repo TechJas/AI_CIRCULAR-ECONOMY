@@ -50,7 +50,7 @@ def render():
     ), unsafe_allow_html=True)
 
     client   = get_supabase_client()
-    raw_data = fetch_table_data(client, TABLE_LOGISTICS) if client else []
+    raw_data = fetch_table_data(client, TABLE_LOGISTICS)
     df       = pd.DataFrame(raw_data) if raw_data else pd.DataFrame()
 
     c1, c2, c3, c4 = st.columns(4)

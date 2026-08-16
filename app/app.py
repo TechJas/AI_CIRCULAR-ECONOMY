@@ -191,7 +191,7 @@ def render_home():
             len(df_farmers),
             len(df_market),
             len(df_logistics),
-            len(pd.DataFrame(fetch_table_data(client, TABLE_MARKETPLACE))) if client else 0,
+            len(pd.DataFrame(fetch_table_data(client, TABLE_MARKETPLACE))),
             len(df_waste),
         ],
         "Status": ["🟢 Connected" if len(df_farmers) > 0 else "⚪ No Data",

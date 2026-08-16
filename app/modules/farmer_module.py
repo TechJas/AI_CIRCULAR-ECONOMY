@@ -75,7 +75,7 @@ def render():
     ), unsafe_allow_html=True)
 
     client     = get_supabase_client()
-    raw_data   = fetch_table_data(client, TABLE_FARMERS) if client else []
+    raw_data   = fetch_table_data(client, TABLE_FARMERS)
     df         = pd.DataFrame(raw_data) if raw_data else pd.DataFrame()
 
     # ── KPI Row ──────────────────────────────────────────────────
