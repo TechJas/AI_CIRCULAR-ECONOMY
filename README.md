@@ -219,5 +219,5 @@ MIT — built for academic and research purposes.
 ---
 
 <div align="center">
-⭐ **If this resonates, star the repo — it fuels the team.** ⭐
+⭐**If this resonates, star the repo — it fuels the team**⭐
 </div>
