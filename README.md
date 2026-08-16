@@ -185,8 +185,25 @@ Open **http://localhost:8501** — the dashboard loads straight from the cleaned
 
 ## 📸 Screenshots
 
-*Drop dashboard captures here: Home KPI hero → prediction pages → Circular Score.*
-*Best click-points: the gradient hero, live KPI cards, and a single prediction form with output card.*
+<div align="center">
+
+**Home — hero + live KPI cards**
+
+<img src="app/assets/screenshots/home.png" width="620">
+
+**Waste Utilization — waste-to-value profit predictions**
+
+<img src="app/assets/screenshots/waste_utilization.png" width="620">
+
+**Logistics — spoilage-risk route analytics**
+
+<img src="app/assets/screenshots/logistics.png" width="620">
+
+**Circular Score — composite sustainability index**
+
+<img src="app/assets/screenshots/circular_score.png" width="620">
+
+</div>
 
 ---
 
