@@ -1,7 +1,11 @@
 <div align="center">
 © 2026 Jasmin Banu M | AI Circular Economy Platform
 Licensed under MIT License
-  
+
+> Data is stored in Supabase and loaded at runtime.
+> Cleaned CSVs in data/cleaned/ are used for local development.
+
+
 # 🍌 AI Circular Economy Platform
 
 ### Turning 30–40% banana waste into ML-driven revenue decisions
