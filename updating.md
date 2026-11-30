@@ -24,8 +24,9 @@ no manual page reload is required.
 
 Logic lives in:
 
-- `app/utils/helpers.py` -> `estimate_route_distance_km(source, destination)`
-- `app/utils/constants.py` -> `LOCATION_COORDS`, `ROUTE_DISTANCE_OVERRIDES`, `ROAD_DISTANCE_FACTOR`
+- `app/utils/helpers.py` -> `estimate_route_distance_km(source, destination)` plus the route data
+  (`LOCATION_COORDS`, `ROUTE_DISTANCE_OVERRIDES`, `ROAD_DISTANCE_FACTOR`) embedded as a safe fallback
+- `app/utils/constants.py` -> optional central copies of the same route data (preferred when present)
 - `app/modules/logistics_module.py` -> widget state + `on_change` callback
 
 Resolution order:
@@ -117,13 +118,39 @@ The existing dark card layout, green recycle icon, label, and styling are unchan
 
 ---
 
+## 3. Deployment hotfix - ImportError on Streamlit Cloud
+
+After the first deploy the app failed to start with:
+
+```text
+File "/mount/src/ai_circular-economy/app/app.py", line 18, in <module>
+    from app.utils.helpers import (
+ImportError: cannot import name 'LOCATION_COORDS' from 'app.utils.constants'
+```
+
+Cause: the running container had the new `helpers.py` but a stale `constants.py` that did not
+define `LOCATION_COORDS` / `ROUTE_DISTANCE_OVERRIDES` / `ROAD_DISTANCE_FACTOR`.
+
+Fix: `helpers.py` no longer imports those names directly. The route data is embedded in
+`helpers.py` as a fallback and is only overridden from `constants.py` when those names exist. This
+makes the module self-contained, so the app boots even when `constants.py` has not been refreshed,
+and auto-distance keeps working.
+
+Verified against the stale-`constants.py` scenario:
+
+```text
+IMPORT OK; dist Cuddalore->Chennai = 186.0
+```
+
+---
+
 ## Files Changed
 
 | File | Change |
 | --- | --- |
 | `app/modules/logistics_module.py` | Distance auto-calculation + session-state binding + reset guard |
-| `app/utils/helpers.py` | `estimate_route_distance_km()` support and new `compute_waste_profit_margin()` |
-| `app/utils/constants.py` | Location coordinates, route overrides, road-distance factor |
+| `app/utils/helpers.py` | Self-contained route data (fallback) + `estimate_route_distance_km()` + `compute_waste_profit_margin()` |
+| `app/utils/constants.py` | Optional central copies of coordinates, route overrides, road-distance factor |
 | `app/app.py` | Home `Waste Profit` card now uses the clamped percentage helper |
 
 ---

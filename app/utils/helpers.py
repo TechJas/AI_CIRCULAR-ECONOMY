@@ -5,9 +5,56 @@ from math import asin, cos, radians, sin, sqrt
 
 import pandas as pd
 
-from app.utils.constants import (
-    LOCATION_COORDS, ROAD_DISTANCE_FACTOR, ROUTE_DISTANCE_OVERRIDES,
-)
+# Route-distance data is defined here as a safe fallback so this module is
+# self-contained and never fails to import if `constants.py` is stale/partial.
+LOCATION_COORDS = {
+    "Cuddalore": (11.756433, 79.763464),
+    "Dindigul": (10.365646, 77.969326),
+    "Erode": (11.330648, 77.727652),
+    "Kanchipuram": (12.836393, 79.705330),
+    "Karur": (10.959604, 78.080780),
+    "Madurai": (9.926115, 78.114098),
+    "Namakkal": (11.2192, 78.1679),
+    "Salem": (11.655198, 78.158177),
+    "Thanjavur": (10.786027, 79.138150),
+    "Thoothukudi": (8.805260, 78.145275),
+    "Tirunelveli": (8.728427, 77.711293),
+    "Trichy": (10.807114, 78.688094),
+    "Vellore": (12.907175, 79.130970),
+    "Villupuram": (11.9404, 79.4861),
+    "Chennai": (13.083694, 80.270186),
+    "Coimbatore": (11.001812, 76.962843),
+}
+
+ROUTE_DISTANCE_OVERRIDES = {
+    ("Cuddalore", "Chennai"): 186.0,
+    ("Kanchipuram", "Chennai"): 74.0,
+    ("Villupuram", "Chennai"): 167.0,
+    ("Vellore", "Chennai"): 137.0,
+    ("Cuddalore", "Trichy"): 182.0,
+    ("Thanjavur", "Chennai"): 340.0,
+    ("Trichy", "Chennai"): 330.0,
+    ("Madurai", "Chennai"): 465.0,
+    ("Coimbatore", "Chennai"): 507.0,
+    ("Salem", "Chennai"): 342.0,
+    ("Tirunelveli", "Thoothukudi"): 55.0,
+    ("Trichy", "Madurai"): 135.0,
+}
+
+ROAD_DISTANCE_FACTOR = 1.15
+
+try:  # Prefer the central config when it is available.
+    from app.utils.constants import (
+        LOCATION_COORDS as _CONST_LOCATION_COORDS,
+        ROAD_DISTANCE_FACTOR as _CONST_ROAD_DISTANCE_FACTOR,
+        ROUTE_DISTANCE_OVERRIDES as _CONST_ROUTE_DISTANCE_OVERRIDES,
+    )
+except ImportError:
+    pass
+else:
+    LOCATION_COORDS = _CONST_LOCATION_COORDS
+    ROAD_DISTANCE_FACTOR = _CONST_ROAD_DISTANCE_FACTOR
+    ROUTE_DISTANCE_OVERRIDES = _CONST_ROUTE_DISTANCE_OVERRIDES
 
 
 def estimate_route_distance_km(source, destination):
