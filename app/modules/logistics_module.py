@@ -12,9 +12,17 @@ from app.utils.constants import TABLE_LOGISTICS, VEHICLE_TYPES, SOURCE_DISTRICTS
 from app.utils.helpers import (
     kpi_card_html, section_header, format_percentage,
     spoilage_to_risk, insight_card_html, empty_state,
+    estimate_route_distance_km,
 )
 
 DELAY_RISK_OPTIONS = ["Low", "Medium", "High"]
+
+
+def _refresh_logistics_distance():
+    source = st.session_state.get("l_src", SOURCE_DISTRICTS[0])
+    destination = st.session_state.get("l_dst", DEST_MARKETS[0])
+    st.session_state["l_dis"] = estimate_route_distance_km(source, destination)
+    st.session_state["l_auto_route"] = (source, destination)
 
 
 def _logistics_insights(df: pd.DataFrame) -> list:
@@ -66,21 +74,29 @@ def render():
 
     st.markdown("### 🔮 Predict Spoilage Risk")
     st.info("ℹ️ Derived features (cost per km, efficiency scores) are auto-computed from your inputs.")
-    with st.form("log_pred_form"):
-        c1, c2 = st.columns(2)
-        with c1:
-            source_dist    = st.selectbox("Source District",     SOURCE_DISTRICTS,   key="l_src")
-            dest_market    = st.selectbox("Destination Market",  DEST_MARKETS,       key="l_dst")
-            vehicle        = st.selectbox("Vehicle Type",        VEHICLE_TYPES,      key="l_veh")
-            delay_risk     = st.selectbox("Seasonal Delay Risk", DELAY_RISK_OPTIONS, key="l_dly")
-        with c2:
-            distance       = st.number_input("Distance (km)",             1.0, 2000.0, 150.0, step=10.0,  key="l_dis")
-            transport_cost = st.number_input("Transport Cost (₹)",     100.0,500000.0,5000.0, step=100.0, key="l_cst")
-            delivery_time  = st.number_input("Delivery Time (hours)",    0.5,   72.0,   8.0,  step=0.5,   key="l_tim")
-            fuel_price     = st.number_input("Fuel Price (₹/L)",        50.0,  200.0, 100.0,  step=1.0,   key="l_fue")
-            road_score     = st.slider("Road Condition Score (1–10)",    1.0,   10.0,   6.0,  step=0.5,   key="l_rod")
-            freq           = st.number_input("Transport Frequency (weekly)", 1, 30, 5, step=1,            key="l_frq")
-        submitted = st.form_submit_button("🚛 Analyse Spoilage Risk", use_container_width=True)
+
+    st.session_state.setdefault("l_src", SOURCE_DISTRICTS[0])
+    st.session_state.setdefault("l_dst", DEST_MARKETS[0])
+    current_route = (st.session_state["l_src"], st.session_state["l_dst"])
+    if (st.session_state.get("l_auto_route") != current_route
+            or "l_dis" not in st.session_state):
+        st.session_state["l_dis"] = estimate_route_distance_km(*current_route)
+        st.session_state["l_auto_route"] = current_route
+
+    c1, c2 = st.columns(2)
+    with c1:
+        source_dist    = st.selectbox("Source District",     SOURCE_DISTRICTS,   key="l_src", on_change=_refresh_logistics_distance)
+        dest_market    = st.selectbox("Destination Market",  DEST_MARKETS,       key="l_dst", on_change=_refresh_logistics_distance)
+        vehicle        = st.selectbox("Vehicle Type",        VEHICLE_TYPES,      key="l_veh")
+        delay_risk     = st.selectbox("Seasonal Delay Risk", DELAY_RISK_OPTIONS, key="l_dly")
+    with c2:
+        distance       = st.number_input("Distance (km)",             1.0, 2000.0, key="l_dis", step=10.0, format="%.2f")
+        transport_cost = st.number_input("Transport Cost (₹)",     100.0,500000.0,5000.0, step=100.0, key="l_cst")
+        delivery_time  = st.number_input("Delivery Time (hours)",    0.5,   72.0,   8.0,  step=0.5,   key="l_tim")
+        fuel_price     = st.number_input("Fuel Price (₹/L)",        50.0,  200.0, 100.0,  step=1.0,   key="l_fue")
+        road_score     = st.slider("Road Condition Score (1–10)",    1.0,   10.0,   6.0,  step=0.5,   key="l_rod")
+        freq           = st.number_input("Transport Frequency (weekly)", 1, 30, 5, step=1,            key="l_frq")
+    submitted = st.button("🚛 Analyse Spoilage Risk", width="stretch")
 
     if submitted:
         raw = {

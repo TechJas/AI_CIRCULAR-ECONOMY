@@ -1,7 +1,73 @@
 """
 helpers.py — Utility functions for formatting, validation, and display.
 """
+from math import asin, cos, radians, sin, sqrt
+
 import pandas as pd
+
+from app.utils.constants import (
+    LOCATION_COORDS, ROAD_DISTANCE_FACTOR, ROUTE_DISTANCE_OVERRIDES,
+)
+
+
+def estimate_route_distance_km(source, destination):
+    override = ROUTE_DISTANCE_OVERRIDES.get((source, destination))
+    if override is None:
+        override = ROUTE_DISTANCE_OVERRIDES.get((destination, source))
+    if override is not None:
+        return float(override)
+
+    source_coords = LOCATION_COORDS.get(source)
+    destination_coords = LOCATION_COORDS.get(destination)
+    if source_coords is None or destination_coords is None:
+        return 150.0
+
+    lat1, lon1 = map(radians, source_coords)
+    lat2, lon2 = map(radians, destination_coords)
+    dlat = lat2 - lat1
+    dlon = lon2 - lon1
+    haversine = sin(dlat / 2) ** 2 + cos(lat1) * cos(lat2) * sin(dlon / 2) ** 2
+    straight_km = 6371.0088 * 2 * asin(sqrt(haversine))
+    road_km = straight_km * ROAD_DISTANCE_FACTOR
+    return float(min(2000.0, max(1.0, round(road_km))))
+
+
+def compute_waste_profit_margin(df):
+    """Return the average waste profit margin as a 0-100 percentage.
+
+    The ``profit_margin`` column in the waste dataset stores an *absolute*
+    rupee profit (revenue - cost), not a percentage. This helper derives a
+    true margin from revenue/cost when possible, falling back to profit and
+    cost, and always clamps the result to the 0-100 range.
+    """
+    if df is None or df.empty:
+        return 0.0
+
+    def _numeric(column):
+        if column not in df.columns:
+            return None
+        return pd.to_numeric(df[column], errors="coerce")
+
+    resale = _numeric("resale_value")
+    cost = _numeric("processing_cost")
+    profit = _numeric("profit_margin")
+
+    revenue = resale
+    if revenue is None and profit is not None and cost is not None:
+        revenue = profit + cost
+
+    if revenue is not None and cost is not None:
+        valid = revenue.notna() & cost.notna() & (revenue > 0)
+        if valid.any():
+            margins = ((revenue[valid] - cost[valid]) / revenue[valid]) * 100.0
+            return float(margins.clip(lower=0.0, upper=100.0).mean())
+
+    if profit is not None:
+        margins = profit.dropna().clip(lower=0.0, upper=100.0)
+        if not margins.empty:
+            return float(margins.mean())
+
+    return 0.0
 
 
 def format_currency(value, symbol="₹"):

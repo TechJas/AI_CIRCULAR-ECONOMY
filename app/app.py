@@ -15,7 +15,9 @@ from app.utils.constants import (
     TABLE_FARMERS, TABLE_AGRI_MARKET, TABLE_LOGISTICS,
     TABLE_WASTE, TABLE_MARKETPLACE,
 )
-from app.utils.helpers import kpi_card_html, format_currency, format_percentage
+from app.utils.helpers import (
+    kpi_card_html, format_currency, format_percentage, compute_waste_profit_margin,
+)
 
 
 # ─── Page Configuration ──────────────────────────────────────────
@@ -144,8 +146,8 @@ def render_home():
         st.markdown(kpi_card_html("Avg Spoilage", format_percentage(avg_spoilage), "🥬"), unsafe_allow_html=True)
 
     with col4:
-        avg_margin = df_waste["profit_margin"].mean() if not df_waste.empty and "profit_margin" in df_waste.columns else 0
-        st.markdown(kpi_card_html("Waste Profit", format_percentage(avg_margin), "♻️"), unsafe_allow_html=True)
+        waste_margin = compute_waste_profit_margin(df_waste)
+        st.markdown(kpi_card_html("Waste Profit", format_percentage(waste_margin), "♻️"), unsafe_allow_html=True)
 
     st.markdown("<br>", unsafe_allow_html=True)
 
